@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-11-28T21:12:55+08:00",
+  "generated_at": "2026-11-29T05:47:30+08:00",
   "latest_published_at": "2026-11-27",
   "freshness": {
     "live_window_days": 7,
     "current_window_days": 30,
     "stale_after_days": 30,
     "retention_days": 30,
-    "oldest_kept_date": "2026-10-29",
-    "expired_items_removed": 0
+    "oldest_kept_date": "2026-10-30",
+    "expired_items_removed": 1
   },
   "source_health": {
     "status": "healthy",
-    "last_discovery_at": "2026-11-28T21:12:50+08:00",
+    "last_discovery_at": "2026-11-29T05:47:25+08:00",
     "automatic_sources": {
       "news_rss": {
         "status": "healthy",
-        "last_attempt_at": "2026-11-28T21:12:50+08:00",
+        "last_attempt_at": "2026-11-29T05:47:25+08:00",
         "item_count": 1,
         "schedule": "every_2_hours"
       },
       "rsshub": {
         "status": "healthy",
-        "last_attempt_at": "2026-11-28T21:12:50+08:00",
+        "last_attempt_at": "2026-11-29T05:47:25+08:00",
         "item_count": 26
       }
     },
@@ -90,7 +90,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.i06xyzXVzwXVUFVcG3miqg&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-11-28T21:12:55+08:00",
+      "collected_at": "2026-11-29T05:47:30+08:00",
       "discovery_query": "武汉 菊展",
       "image_source": "rss_thumbnail"
     },
@@ -111,7 +111,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.kg1qaiVHvEwwhBiNz5OlZg&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-11-28T21:12:55+08:00",
+      "collected_at": "2026-11-29T05:47:30+08:00",
       "discovery_query": "武汉 菊展",
       "image_source": "rss_thumbnail"
     },
@@ -132,7 +132,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.tSHKO9qfRpgEIB__spOk_g&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-11-28T21:12:55+08:00",
+      "collected_at": "2026-11-29T05:47:30+08:00",
       "discovery_query": "武汉 亲子 活动",
       "image_source": "rss_thumbnail"
     },
@@ -153,7 +153,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-11-28T21:12:55+08:00",
+      "collected_at": "2026-11-29T05:47:30+08:00",
       "discovery_query": "武汉 公园 展览"
     },
     {
@@ -173,7 +173,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-11-28T21:12:55+08:00",
+      "collected_at": "2026-11-29T05:47:30+08:00",
       "discovery_query": "武汉 公园 展览"
     },
     {
@@ -193,7 +193,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-11-28T21:12:55+08:00",
+      "collected_at": "2026-11-29T05:47:30+08:00",
       "discovery_query": "武汉 公园 展览"
     },
     {
@@ -213,7 +213,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.dhW0knjPVvVYL9BFnhsCFw&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-11-28T21:12:55+08:00",
+      "collected_at": "2026-11-29T05:47:30+08:00",
       "discovery_query": "武汉 菊展",
       "image_source": "rss_thumbnail"
     },
@@ -234,27 +234,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-11-28T21:12:55+08:00",
-      "discovery_query": "武汉 菊展"
-    },
-    {
-      "id": "f92b5f0b521fc4f6",
-      "platform": "local_news",
-      "source_type": "public_news_rss",
-      "title": "园藏秋意，菊漾书香！武汉洪山幸福湾菊展邀市民赏秋",
-      "summary": "在武汉市洪山区南湖幸福湾水上公园，你可能会产生错觉：花丛里怎么有大象漫步？水岸边怎么有海豚？公园里怎么还立着一本巨书？今天，武汉市第43届（洪山区第39届）金秋菊展正式展出。其实昨天布展刚完成，就有心急的市民来探营了。走，跟着我们循着花香去看看。 本届菊展布展面积约1500平方米。顺着南湖湿地的地貌",
-      "author": "长江云 - 湖北网络广播电视台官方网站",
-      "url": "https://news.hbtv.com.cn/p/4639115.html",
-      "published_at": "2026-10-29",
-      "place_name": "",
-      "district": "洪山区",
-      "tags": [
-        "实时资讯",
-        "武汉文旅"
-      ],
-      "image": "",
-      "review_status": "auto_trusted",
-      "collected_at": "2026-11-28T21:12:55+08:00",
+      "collected_at": "2026-11-29T05:47:30+08:00",
       "discovery_query": "武汉 菊展"
     }
   ]
