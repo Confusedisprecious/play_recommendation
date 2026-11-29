@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-11-29T21:31:02+08:00",
+  "generated_at": "2026-11-30T05:49:52+08:00",
   "latest_published_at": "2026-11-27",
   "freshness": {
     "live_window_days": 7,
     "current_window_days": 30,
     "stale_after_days": 30,
     "retention_days": 30,
-    "oldest_kept_date": "2026-10-30",
-    "expired_items_removed": 0
+    "oldest_kept_date": "2026-10-31",
+    "expired_items_removed": 3
   },
   "source_health": {
-    "status": "degraded",
-    "last_discovery_at": "2026-11-29T21:30:59+08:00",
+    "status": "healthy",
+    "last_discovery_at": "2026-11-30T05:49:47+08:00",
     "automatic_sources": {
       "news_rss": {
-        "status": "error",
-        "last_attempt_at": "2026-11-29T21:30:59+08:00",
-        "item_count": 0,
-        "message": "not well-formed (invalid token): line 1, column 41"
+        "status": "healthy",
+        "last_attempt_at": "2026-11-30T05:49:47+08:00",
+        "item_count": 1,
+        "schedule": "every_2_hours"
       },
       "rsshub": {
         "status": "healthy",
-        "last_attempt_at": "2026-11-29T21:30:59+08:00",
+        "last_attempt_at": "2026-11-30T05:49:47+08:00",
         "item_count": 26
       }
     },
@@ -36,9 +36,7 @@
       }
     },
     "pending_review": 24,
-    "errors": [
-      "News RSS: not well-formed (invalid token): line 1, column 41"
-    ]
+    "errors": []
   },
   "policy": {
     "collection_mode": "trusted_public_feed_or_reviewed_authorized_export",
@@ -92,7 +90,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.i06xyzXVzwXVUFVcG3miqg&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-11-29T21:31:02+08:00",
+      "collected_at": "2026-11-30T05:49:52+08:00",
       "discovery_query": "武汉 菊展",
       "image_source": "rss_thumbnail"
     },
@@ -113,7 +111,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.kg1qaiVHvEwwhBiNz5OlZg&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-11-29T21:31:02+08:00",
+      "collected_at": "2026-11-30T05:49:52+08:00",
       "discovery_query": "武汉 菊展",
       "image_source": "rss_thumbnail"
     },
@@ -134,7 +132,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.tSHKO9qfRpgEIB__spOk_g&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-11-29T21:31:02+08:00",
+      "collected_at": "2026-11-30T05:49:52+08:00",
       "discovery_query": "武汉 亲子 活动",
       "image_source": "rss_thumbnail"
     },
@@ -155,7 +153,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-11-29T21:31:02+08:00",
+      "collected_at": "2026-11-30T05:49:52+08:00",
       "discovery_query": "武汉 公园 展览"
     },
     {
@@ -175,69 +173,8 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-11-29T21:31:02+08:00",
+      "collected_at": "2026-11-30T05:49:52+08:00",
       "discovery_query": "武汉 公园 展览"
-    },
-    {
-      "id": "6067fea548d7c843",
-      "platform": "local_news",
-      "source_type": "public_news_rss",
-      "title": "武汉金秋菊展正式开展，赏花打卡，还有这些玩法",
-      "summary": "10月30日，以“湿地涵秋 菊耀江城”为主题的武汉市第43届金秋菊展正式开展，持续至11月30日。全市20个展区展点同步迎客，千余种、60万盆菊花铺展成满城秋色。开展首日，汉口江滩、中山公园、沙湖公园、武汉动物园四大主题展区欢声笑语。今年菊展不只是 ...",
-      "author": "长江网",
-      "url": "https://news.cjn.cn/whpd/yw_19947/202610/t5354387.htm",
-      "published_at": "2026-10-30",
-      "place_name": "",
-      "district": "",
-      "tags": [
-        "实时资讯",
-        "武汉文旅"
-      ],
-      "image": "",
-      "review_status": "auto_trusted",
-      "collected_at": "2026-11-29T21:31:02+08:00",
-      "discovery_query": "武汉 公园 展览"
-    },
-    {
-      "id": "c2dea36e0090083a",
-      "platform": "local_news",
-      "source_type": "public_news_rss",
-      "title": "武汉市武昌区第35届街头菊展启幕，斗级营花境与黄鹤楼同框入画",
-      "summary": "黄鹤楼下寻秋韵，斗级营中观菊集。10月30日，武汉市第43届金秋菊展暨武昌区第35届街头菊展在斗级营街区正式启幕。本届菊展以“山水武昌·古城新妆”为主题，依托斗级营历史街区的独特肌理，串联黄鹤楼与长江大桥两大城市地标，为市民送上秋日浪漫，持续擦亮武汉“湿地花城”名片。 满斗广场上的“金斗菊香”是本届",
-      "author": "长江云 - 湖北网络广播电视台官方网站",
-      "url": "https://news.hbtv.com.cn/p/4639216.html",
-      "published_at": "2026-10-30",
-      "place_name": "",
-      "district": "武昌区",
-      "tags": [
-        "实时资讯",
-        "武汉文旅"
-      ],
-      "image": "https://www.bing.com/th?id=ONUT.dhW0knjPVvVYL9BFnhsCFw&pid=News&w=960&h=540&c=7&rs=1",
-      "review_status": "auto_trusted",
-      "collected_at": "2026-11-29T21:31:02+08:00",
-      "discovery_query": "武汉 菊展",
-      "image_source": "rss_thumbnail"
-    },
-    {
-      "id": "bac139edeb22a549",
-      "platform": "local_news",
-      "source_type": "public_news_rss",
-      "title": "武汉金秋菊展开幕 解锁花样秋色",
-      "summary": "10月30日，武汉规模最大的秋季花展——第43届金秋菊展开门迎客。这场陪伴武汉人70年的秋日花事，今年打出“花展+文商旅体”组合拳，焕发全新活力。 记者 杨旭珲：武汉的秋天有一种特别的美，叫做“满城尽带黄金甲”。今年的武汉金秋菊展如约而至，全市20个展区展位，上千种品种、60万盆菊花铺展成满城秋色，",
-      "author": "长江云 - 湖北网络广播电视台官方网站",
-      "url": "https://news.hbtv.com.cn/p/4639379.html",
-      "published_at": "2026-10-30",
-      "place_name": "",
-      "district": "",
-      "tags": [
-        "实时资讯",
-        "武汉文旅"
-      ],
-      "image": "",
-      "review_status": "auto_trusted",
-      "collected_at": "2026-11-29T21:31:02+08:00",
-      "discovery_query": "武汉 菊展"
     }
   ]
 }

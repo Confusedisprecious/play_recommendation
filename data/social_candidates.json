@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:30:59+08:00",
+  "generated_at": "2026-11-30T05:49:47+08:00",
   "publish_requires_review": true,
   "configured": {
     "searxng": false,
@@ -8,14 +8,14 @@
   },
   "source_status": {
     "news_rss": {
-      "status": "error",
-      "last_attempt_at": "2026-11-29T21:30:59+08:00",
-      "item_count": 0,
-      "message": "not well-formed (invalid token): line 1, column 41"
+      "status": "healthy",
+      "last_attempt_at": "2026-11-30T05:49:47+08:00",
+      "item_count": 1,
+      "schedule": "every_2_hours"
     },
     "rsshub": {
       "status": "healthy",
-      "last_attempt_at": "2026-11-29T21:30:59+08:00",
+      "last_attempt_at": "2026-11-30T05:49:47+08:00",
       "item_count": 26
     }
   },
@@ -29,16 +29,14 @@
       "credential_scope": "local_only"
     }
   },
-  "errors": [
-    "News RSS: not well-formed (invalid token): line 1, column 41"
-  ],
+  "errors": [],
   "items": [
     {
       "id": "a5a4df4ffd7a3563",
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "圣诞礼盒，3D打印专属定制",
-      "summary": "Length: 00:40 AuthorID: 516403439 Play: 361 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
+      "summary": "Length: 00:40 AuthorID: 516403439 Play: 362 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117691482374453",
       "published_at": "2026-11-28",
@@ -50,7 +48,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉免费遛娃烧烤露营，能玩水玩沙公园",
-      "summary": "Length: 01:44 AuthorID: 510621129 Play: 1309 Favorite: 22 Danmaku: 0 Comment: 6 从武昌市区开车半个小时就能到！这里有着超美的杉树林，细腻的江边沙滩，在树荫下露营太舒服啦！附免费沙滩详细路线攻略和露营好物分享 Match By: title,tag",
+      "summary": "Length: 01:44 AuthorID: 510621129 Play: 1400 Favorite: 26 Danmaku: 0 Comment: 6 从武昌市区开车半个小时就能到！这里有着超美的杉树林，细腻的江边沙滩，在树荫下露营太舒服啦！附免费沙滩详细路线攻略和露营好物分享 Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117688781244122",
       "published_at": "2026-11-27",
@@ -114,7 +112,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "掌管耗材的“神”",
-      "summary": "Length: 00:19 AuthorID: 516403439 Play: 402 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
+      "summary": "Length: 00:19 AuthorID: 516403439 Play: 405 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117670125177303",
       "published_at": "2026-11-24",
@@ -158,7 +156,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉10个免费遛娃宝藏地！值得反复刷N次",
-      "summary": "Length: 02:57 AuthorID: 510621129 Play: 814 Favorite: 53 Danmaku: 0 Comment: 1 记得点赞收藏，周末带娃直接冲。 Match By: title,description,tag",
+      "summary": "Length: 02:57 AuthorID: 510621129 Play: 826 Favorite: 54 Danmaku: 0 Comment: 1 记得点赞收藏，周末带娃直接冲。 Match By: title,description,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117660377417891",
       "published_at": "2026-11-22",
@@ -194,7 +192,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉麓客岛最新0元遛娃攻略免费天花板：开放时间有调整，水线公园也暂停开放了。",
-      "summary": "Length: 01:26 AuthorID: 510621129 Play: 688 Favorite: 15 Danmaku: 0 Comment: 3 - Match By: title",
+      "summary": "Length: 01:26 AuthorID: 510621129 Play: 696 Favorite: 15 Danmaku: 0 Comment: 3 - Match By: title",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117626336445675",
       "published_at": "2026-11-16",
@@ -254,7 +252,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "带老人娃逛武汉赏秋，最怕的就是台阶！",
-      "summary": "Length: 04:32 AuthorID: 19051389 Play: 622 Favorite: 18 Danmaku: 0 Comment: 2 谁懂啊！三代人一起在武汉赏秋，最折磨人的不是走路，是台阶！ 带爷爷奶奶 + 小朋友出门，爬山、爬台阶的景点直接 pass！ 这条路线，全程平路，一步台阶都不用爬 第一站：解放公园公孙坪银杏 上百棵银杏连成林子，11 月中旬金黄，落叶堆到脚踝。 奶奶安安静静看风景，小朋友在落叶里撒欢，画面太治愈。 第二站：沙湖公园 C 区",
+      "summary": "Length: 04:32 AuthorID: 19051389 Play: 625 Favorite: 18 Danmaku: 0 Comment: 2 谁懂啊！三代人一起在武汉赏秋，最折磨人的不是走路，是台阶！ 带爷爷奶奶 + 小朋友出门，爬山、爬台阶的景点直接 pass！ 这条路线，全程平路，一步台阶都不用爬 第一站：解放公园公孙坪银杏 上百棵银杏连成林子，11 月中旬金黄，落叶堆到脚踝。 奶奶安安静静看风景，小朋友在落叶里撒欢，画面太治愈。 第二站：沙湖公园 C 区",
       "author": "小橙的城市地图",
       "url": "https://www.bilibili.com/video/av117585886648391",
       "published_at": "2026-11-09",
@@ -266,7 +264,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "从下载到创造，一台3D打印机能玩多久",
-      "summary": "Length: 00:20 AuthorID: 516403439 Play: 382 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
+      "summary": "Length: 00:20 AuthorID: 516403439 Play: 383 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117575702806619",
       "published_at": "2026-11-08",
@@ -302,7 +300,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉真正的亲子入门徒步路线-木兰古门小环线！",
-      "summary": "Length: 04:13 AuthorID: 13710009 Play: 344 Favorite: 5 Danmaku: 0 Comment: 5 可以说是武汉最有体验感的亲子入门徒步路线了，导航黄陂古门冲就能到达路线起点。两步路搜索木兰古门，里面4公里的那条就是这个路线了，全程4公里左右爬升大概两百多不到三百米。一路都是天然形成的怪石，这个季节还有各种红叶。全程大部分是石板台阶路，少量岩石和沙石路。不需要手脚并用攀岩什么的，不用带手套。带足饮食就行，山上没有补给。有登",
+      "summary": "Length: 04:13 AuthorID: 13710009 Play: 345 Favorite: 5 Danmaku: 0 Comment: 5 可以说是武汉最有体验感的亲子入门徒步路线了，导航黄陂古门冲就能到达路线起点。两步路搜索木兰古门，里面4公里的那条就是这个路线了，全程4公里左右爬升大概两百多不到三百米。一路都是天然形成的怪石，这个季节还有各种红叶。全程大部分是石板台阶路，少量岩石和沙石路。不需要手脚并用攀岩什么的，不用带手套。带足饮食就行，山上没有补给。有登",
       "author": "瞭望塔Vision",
       "url": "https://www.bilibili.com/video/av117564025931664",
       "published_at": "2026-11-05",
@@ -390,7 +388,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "happy波带你武汉野生动物王国",
-      "summary": "Length: 01:34 AuthorID: 1757368132 Play: 351 Favorite: 0 Danmaku: 0 Comment: 2 武汉野生动物王国藏在蔡甸山林间，园区面积大，动物种类丰富，还有飞禽秀、童话剧场等精彩动物表演，能近距离和小动物互动。带娃逛完整趟腿都走酸了，看着孩子开心的模样，勾起童年回忆。小时候去中山公园，就只有海豹表演。你们小时候都去过哪些动物园？原来简单的快乐，是可以代代传递的。 Match By: title,descripti",
+      "summary": "Length: 01:34 AuthorID: 1757368132 Play: 352 Favorite: 0 Danmaku: 0 Comment: 2 武汉野生动物王国藏在蔡甸山林间，园区面积大，动物种类丰富，还有飞禽秀、童话剧场等精彩动物表演，能近距离和小动物互动。带娃逛完整趟腿都走酸了，看着孩子开心的模样，勾起童年回忆。小时候去中山公园，就只有海豹表演。你们小时候都去过哪些动物园？原来简单的快乐，是可以代代传递的。 Match By: title,descripti",
       "author": "happy波三镇跑",
       "url": "https://www.bilibili.com/video/av117544413365915",
       "published_at": "2026-11-02",
