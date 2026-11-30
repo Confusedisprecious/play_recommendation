@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T05:49:47+08:00",
+  "generated_at": "2026-11-30T11:31:20+08:00",
   "publish_requires_review": true,
   "configured": {
     "searxng": false,
@@ -9,14 +9,14 @@
   "source_status": {
     "news_rss": {
       "status": "healthy",
-      "last_attempt_at": "2026-11-30T05:49:47+08:00",
+      "last_attempt_at": "2026-11-30T11:31:20+08:00",
       "item_count": 1,
       "schedule": "every_2_hours"
     },
     "rsshub": {
       "status": "healthy",
-      "last_attempt_at": "2026-11-30T05:49:47+08:00",
-      "item_count": 26
+      "last_attempt_at": "2026-11-30T11:31:20+08:00",
+      "item_count": 25
     }
   },
   "connectors": {
@@ -36,7 +36,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "圣诞礼盒，3D打印专属定制",
-      "summary": "Length: 00:40 AuthorID: 516403439 Play: 362 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
+      "summary": "Length: 00:40 AuthorID: 516403439 Play: 363 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117691482374453",
       "published_at": "2026-11-28",
@@ -48,7 +48,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉免费遛娃烧烤露营，能玩水玩沙公园",
-      "summary": "Length: 01:44 AuthorID: 510621129 Play: 1400 Favorite: 26 Danmaku: 0 Comment: 6 从武昌市区开车半个小时就能到！这里有着超美的杉树林，细腻的江边沙滩，在树荫下露营太舒服啦！附免费沙滩详细路线攻略和露营好物分享 Match By: title,tag",
+      "summary": "Length: 01:44 AuthorID: 510621129 Play: 1452 Favorite: 26 Danmaku: 0 Comment: 6 从武昌市区开车半个小时就能到！这里有着超美的杉树林，细腻的江边沙滩，在树荫下露营太舒服啦！附免费沙滩详细路线攻略和露营好物分享 Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117688781244122",
       "published_at": "2026-11-27",
@@ -80,7 +80,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "3D打印不倒翁自由",
-      "summary": "Length: 00:29 AuthorID: 516403439 Play: 333 Favorite: 1 Danmaku: 0 Comment: 0 - Match By: tag",
+      "summary": "Length: 00:29 AuthorID: 516403439 Play: 334 Favorite: 1 Danmaku: 0 Comment: 0 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117681533485828",
       "published_at": "2026-11-26",
@@ -112,7 +112,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "掌管耗材的“神”",
-      "summary": "Length: 00:19 AuthorID: 516403439 Play: 405 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
+      "summary": "Length: 00:19 AuthorID: 516403439 Play: 408 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117670125177303",
       "published_at": "2026-11-24",
@@ -156,7 +156,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉10个免费遛娃宝藏地！值得反复刷N次",
-      "summary": "Length: 02:57 AuthorID: 510621129 Play: 826 Favorite: 54 Danmaku: 0 Comment: 1 记得点赞收藏，周末带娃直接冲。 Match By: title,description,tag",
+      "summary": "Length: 02:57 AuthorID: 510621129 Play: 840 Favorite: 55 Danmaku: 0 Comment: 1 记得点赞收藏，周末带娃直接冲。 Match By: title,description,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117660377417891",
       "published_at": "2026-11-22",
@@ -180,7 +180,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "几好的太阳额！来东湖遛娃溜女朋友的～珍藏路线～#东湖游玩攻略 #武汉旅游攻略 #户外亲子徒步爬山 #中国地质大学 #珠宝首饰",
-      "summary": "Length: 03:11 AuthorID: 519738984 Play: 439 Favorite: 3 Danmaku: 0 Comment: 2 - Match By: title,tag",
+      "summary": "Length: 03:11 AuthorID: 519738984 Play: 440 Favorite: 3 Danmaku: 0 Comment: 2 - Match By: title,tag",
       "author": "魔滴刚",
       "url": "https://www.bilibili.com/video/av117641284948371",
       "published_at": "2026-11-19",
@@ -192,7 +192,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉麓客岛最新0元遛娃攻略免费天花板：开放时间有调整，水线公园也暂停开放了。",
-      "summary": "Length: 01:26 AuthorID: 510621129 Play: 696 Favorite: 15 Danmaku: 0 Comment: 3 - Match By: title",
+      "summary": "Length: 01:26 AuthorID: 510621129 Play: 698 Favorite: 14 Danmaku: 0 Comment: 3 - Match By: title",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117626336445675",
       "published_at": "2026-11-16",
@@ -252,7 +252,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "带老人娃逛武汉赏秋，最怕的就是台阶！",
-      "summary": "Length: 04:32 AuthorID: 19051389 Play: 625 Favorite: 18 Danmaku: 0 Comment: 2 谁懂啊！三代人一起在武汉赏秋，最折磨人的不是走路，是台阶！ 带爷爷奶奶 + 小朋友出门，爬山、爬台阶的景点直接 pass！ 这条路线，全程平路，一步台阶都不用爬 第一站：解放公园公孙坪银杏 上百棵银杏连成林子，11 月中旬金黄，落叶堆到脚踝。 奶奶安安静静看风景，小朋友在落叶里撒欢，画面太治愈。 第二站：沙湖公园 C 区",
+      "summary": "Length: 04:32 AuthorID: 19051389 Play: 636 Favorite: 18 Danmaku: 0 Comment: 2 谁懂啊！三代人一起在武汉赏秋，最折磨人的不是走路，是台阶！ 带爷爷奶奶 + 小朋友出门，爬山、爬台阶的景点直接 pass！ 这条路线，全程平路，一步台阶都不用爬 第一站：解放公园公孙坪银杏 上百棵银杏连成林子，11 月中旬金黄，落叶堆到脚踝。 奶奶安安静静看风景，小朋友在落叶里撒欢，画面太治愈。 第二站：沙湖公园 C 区",
       "author": "小橙的城市地图",
       "url": "https://www.bilibili.com/video/av117585886648391",
       "published_at": "2026-11-09",
@@ -406,78 +406,6 @@
       "published_at": "2026-11-01",
       "discovery_query": "B站视频搜索：武汉遛娃（最新发布）",
       "review_status": "pending"
-    },
-    {
-      "id": "b659a9244de34137",
-      "platform": "bilibili",
-      "source_type": "rsshub_feed",
-      "title": "武汉小学生自己的3D打印万圣节作品",
-      "summary": "Length: 00:25 AuthorID: 516403439 Play: 360 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title,tag",
-      "author": "paulson沈",
-      "url": "https://www.bilibili.com/video/av117528508500818",
-      "published_at": "2026-10-30",
-      "discovery_query": "B站视频搜索：武汉遛娃（最新发布）",
-      "review_status": "pending"
-    },
-    {
-      "id": "6067fea548d7c843",
-      "platform": "local_news",
-      "source_type": "public_news_rss",
-      "title": "武汉金秋菊展正式开展，赏花打卡，还有这些玩法",
-      "summary": "10月30日，以“湿地涵秋 菊耀江城”为主题的武汉市第43届金秋菊展正式开展，持续至11月30日。全市20个展区展点同步迎客，千余种、60万盆菊花铺展成满城秋色。开展首日，汉口江滩、中山公园、沙湖公园、武汉动物园四大主题展区欢声笑语。今年菊展不只是 ...",
-      "author": "长江网",
-      "url": "https://news.cjn.cn/whpd/yw_19947/202610/t5354387.htm",
-      "published_at": "2026-10-30",
-      "place_name": "",
-      "district": "",
-      "tags": [
-        "实时资讯",
-        "武汉文旅"
-      ],
-      "image": "",
-      "image_source": "",
-      "discovery_query": "武汉 公园 展览",
-      "review_status": "auto_trusted"
-    },
-    {
-      "id": "c2dea36e0090083a",
-      "platform": "local_news",
-      "source_type": "public_news_rss",
-      "title": "武汉市武昌区第35届街头菊展启幕，斗级营花境与黄鹤楼同框入画",
-      "summary": "黄鹤楼下寻秋韵，斗级营中观菊集。10月30日，武汉市第43届金秋菊展暨武昌区第35届街头菊展在斗级营街区正式启幕。本届菊展以“山水武昌·古城新妆”为主题，依托斗级营历史街区的独特肌理，串联黄鹤楼与长江大桥两大城市地标，为市民送上秋日浪漫，持续擦亮武汉“湿地花城”名片。 满斗广场上的“金斗菊香”是本届菊展人气最旺的核心区域。缤纷城菊、金斗幻彩、金菊蝶舞等大型花艺装置次第亮相，心形时钟花艺装置流光熠熠 ...",
-      "author": "长江云 - 湖北网络广播电视台官方网站",
-      "url": "https://news.hbtv.com.cn/p/4639216.html",
-      "published_at": "2026-10-30",
-      "place_name": "",
-      "district": "武昌区",
-      "tags": [
-        "实时资讯",
-        "武汉文旅"
-      ],
-      "image": "https://www.bing.com/th?id=ONUT.dhW0knjPVvVYL9BFnhsCFw&pid=News&w=960&h=540&c=7&rs=1",
-      "image_source": "rss_thumbnail",
-      "discovery_query": "武汉 菊展",
-      "review_status": "auto_trusted"
-    },
-    {
-      "id": "bac139edeb22a549",
-      "platform": "local_news",
-      "source_type": "public_news_rss",
-      "title": "武汉金秋菊展开幕 解锁花样秋色",
-      "summary": "10月30日，武汉规模最大的秋季花展——第43届金秋菊展开门迎客。这场陪伴武汉人70年的秋日花事，今年打出“花展+文商旅体”组合拳，焕发全新活力。 记者 杨旭珲：武汉的秋天有一种特别的美，叫做“满城尽带黄金甲”。今年的武汉金秋菊展如约而至，全市20个展区展位，上千种品种、60万盆菊花铺展成满城秋色，无需预约，无需门票，随处可看。 武汉市民 张女士：这个菊花展，它陪伴我们到老，是我们永久的记忆、美好 ...",
-      "author": "长江云 - 湖北网络广播电视台官方网站",
-      "url": "https://news.hbtv.com.cn/p/4639379.html",
-      "published_at": "2026-10-30",
-      "place_name": "",
-      "district": "",
-      "tags": [
-        "实时资讯",
-        "武汉文旅"
-      ],
-      "image": "",
-      "image_source": "",
-      "discovery_query": "武汉 菊展",
-      "review_status": "auto_trusted"
     }
   ]
 }
