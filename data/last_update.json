@@ -1,10 +1,10 @@
 {
-  "last_update": "2026-11-30 23:46",
-  "next_update": "2026-12-01 00:00",
+  "last_update": "2026-12-01 15:05",
+  "next_update": "2026-12-01 16:00",
   "data_version": "1.5",
   "update_interval_hours": 2,
   "total_places": 64,
-  "total_events": 128,
+  "total_events": 129,
   "total_promotions": 7,
   "total_hot_events": 10,
   "total_social_items": 5,
