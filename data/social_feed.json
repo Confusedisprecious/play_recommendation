@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-01T15:00:18+08:00",
-  "latest_published_at": "2026-11-27",
+  "generated_at": "2026-12-02T13:53:32+08:00",
+  "latest_published_at": "2026-12-01",
   "freshness": {
     "live_window_days": 7,
     "current_window_days": 30,
     "stale_after_days": 30,
     "retention_days": 30,
-    "oldest_kept_date": "2026-11-01",
+    "oldest_kept_date": "2026-11-02",
     "expired_items_removed": 0
   },
   "source_health": {
-    "status": "degraded",
-    "last_discovery_at": "2026-12-01T15:00:15+08:00",
+    "status": "healthy",
+    "last_discovery_at": "2026-12-02T13:53:27+08:00",
     "automatic_sources": {
       "news_rss": {
-        "status": "error",
-        "last_attempt_at": "2026-12-01T15:00:15+08:00",
-        "item_count": 0,
-        "message": "not well-formed (invalid token): line 1, column 41"
+        "status": "healthy",
+        "last_attempt_at": "2026-12-02T13:53:27+08:00",
+        "item_count": 3,
+        "schedule": "every_2_hours"
       },
       "rsshub": {
         "status": "healthy",
-        "last_attempt_at": "2026-12-01T15:00:15+08:00",
+        "last_attempt_at": "2026-12-02T13:53:27+08:00",
         "item_count": 25
       }
     },
@@ -36,9 +36,7 @@
       }
     },
     "pending_review": 23,
-    "errors": [
-      "News RSS: not well-formed (invalid token): line 1, column 41"
-    ]
+    "errors": []
   },
   "policy": {
     "collection_mode": "trusted_public_feed_or_reviewed_authorized_export",
@@ -76,6 +74,46 @@
   ],
   "items": [
     {
+      "id": "03be3132c999fb34",
+      "platform": "local_news",
+      "source_type": "public_news_rss",
+      "title": "探秘“核”心奥秘・趣享亲子时光 ——佛祖岭街道黄龙山社区开展 ...",
+      "summary": "长江网讯（通讯员彭思怡） 为丰富辖区青少年周末课余生活，普及核电科技知识，增进亲子互动协作，深化校社共建科普育人平台，11月28日上午，黄龙山社区联动武汉设计工程学院师生志愿者，在社区党群服务中心开展亲子公益趣味课堂。活动融合核电科普宣讲、筷子传递乒乓球趣味竞技、扭扭棒创意手工三大环节，以动静结合的",
+      "author": "长江网",
+      "url": "https://news.cjn.cn/whpd/yw_19947/202612/t5364409.htm",
+      "published_at": "2026-12-01",
+      "place_name": "",
+      "district": "",
+      "tags": [
+        "实时资讯",
+        "武汉文旅"
+      ],
+      "image": "",
+      "review_status": "auto_trusted",
+      "collected_at": "2026-12-02T13:53:32+08:00",
+      "discovery_query": "武汉 亲子 活动"
+    },
+    {
+      "id": "870852b896bcd7ac",
+      "platform": "local_news",
+      "source_type": "public_news_rss",
+      "title": "江岸区实验星汇（博雅）幼儿园亲子运动会让孩子“说了算”",
+      "summary": "长江网讯（通讯员田玉婷 谢家元） 近日，江岸区实验星汇（博雅）幼儿园举办“星汇活力场，星宝绽锋芒——孩子说了算”亲子运动会。与成人定流程、孩子听指挥不同，本次活动把主动权交给孩子，既是园本“棒棒体育”课程、区级“阳光体能”课题及相关课题实践的一次现场检验，也为家园共育搭建了运动平台。 开幕式上，“精",
+      "author": "长江网",
+      "url": "https://news.cjn.cn/whpd/yw_19947/202612/t5364463.htm",
+      "published_at": "2026-12-01",
+      "place_name": "",
+      "district": "江岸区",
+      "tags": [
+        "实时资讯",
+        "武汉文旅"
+      ],
+      "image": "",
+      "review_status": "auto_trusted",
+      "collected_at": "2026-12-02T13:53:32+08:00",
+      "discovery_query": "武汉 亲子 活动"
+    },
+    {
       "id": "c2305b5a840be4af",
       "platform": "local_news",
       "source_type": "public_news_rss",
@@ -92,7 +130,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.i06xyzXVzwXVUFVcG3miqg&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-01T15:00:18+08:00",
+      "collected_at": "2026-12-02T13:53:32+08:00",
       "discovery_query": "武汉 菊展",
       "image_source": "rss_thumbnail"
     },
@@ -113,7 +151,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.kg1qaiVHvEwwhBiNz5OlZg&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-01T15:00:18+08:00",
+      "collected_at": "2026-12-02T13:53:32+08:00",
       "discovery_query": "武汉 菊展",
       "image_source": "rss_thumbnail"
     },
@@ -134,7 +172,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.tSHKO9qfRpgEIB__spOk_g&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-01T15:00:18+08:00",
+      "collected_at": "2026-12-02T13:53:32+08:00",
       "discovery_query": "武汉 亲子 活动",
       "image_source": "rss_thumbnail"
     },
@@ -155,7 +193,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-01T15:00:18+08:00",
+      "collected_at": "2026-12-02T13:53:32+08:00",
       "discovery_query": "武汉 公园 展览"
     },
     {
@@ -175,7 +213,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-01T15:00:18+08:00",
+      "collected_at": "2026-12-02T13:53:32+08:00",
       "discovery_query": "武汉 公园 展览"
     }
   ]
