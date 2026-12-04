@@ -1,12 +1,12 @@
 {
-  "last_update": "2026-12-03 15:47",
-  "next_update": "2026-12-03 16:00",
+  "last_update": "2026-12-04 14:52",
+  "next_update": "2026-12-04 16:00",
   "data_version": "1.5",
   "update_interval_hours": 2,
   "total_places": 64,
-  "total_events": 129,
+  "total_events": 130,
   "total_promotions": 7,
   "total_hot_events": 10,
-  "total_social_items": 7,
+  "total_social_items": 6,
   "generated_by": "update_all.py"
 }

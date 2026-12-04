@@ -64,15 +64,6 @@
   },
   {
     "rank": 8,
-    "title": "沙湖公园",
-    "heat": 7800,
-    "trend": "up",
-    "place_id": 18,
-    "reason": "社交平台 3 条提及 · 免费入场",
-    "social_mentions": 3
-  },
-  {
-    "rank": 9,
     "title": "解放公园",
     "heat": 7700,
     "trend": "up",
@@ -81,11 +72,20 @@
     "social_mentions": 1
   },
   {
-    "rank": 10,
+    "rank": 9,
     "title": "盘龙城遗址博物院",
     "heat": 7400,
     "trend": "stable",
     "place_id": 46,
+    "reason": "近期活动 · 免费入场",
+    "social_mentions": 0
+  },
+  {
+    "rank": 10,
+    "title": "东湖绿道",
+    "heat": 7200,
+    "trend": "stable",
+    "place_id": 15,
     "reason": "近期活动 · 免费入场",
     "social_mentions": 0
   }
