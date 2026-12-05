@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:03:27+08:00",
+  "generated_at": "2026-12-05T18:53:12+08:00",
   "publish_requires_review": true,
   "configured": {
     "searxng": false,
@@ -8,14 +8,14 @@
   },
   "source_status": {
     "news_rss": {
-      "status": "healthy",
-      "last_attempt_at": "2026-12-05T09:03:27+08:00",
-      "item_count": 3,
-      "schedule": "every_2_hours"
+      "status": "error",
+      "last_attempt_at": "2026-12-05T18:53:12+08:00",
+      "item_count": 0,
+      "message": "not well-formed (invalid token): line 1, column 41"
     },
     "rsshub": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-05T09:03:27+08:00",
+      "last_attempt_at": "2026-12-05T18:53:12+08:00",
       "item_count": 25
     }
   },
@@ -29,14 +29,16 @@
       "credential_scope": "local_only"
     }
   },
-  "errors": [],
+  "errors": [
+    "News RSS: not well-formed (invalid token): line 1, column 41"
+  ],
   "items": [
     {
       "id": "66f0a4281c26083b",
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "3D打印探店打卡",
-      "summary": "Length: 00:12 AuthorID: 516403439 Play: 314 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
+      "summary": "Length: 00:12 AuthorID: 516403439 Play: 322 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117726647419307",
       "published_at": "2026-12-04",
@@ -48,7 +50,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "【まほやく| 央亲子向】我这不能被称之为魔法的愿望...🌙武汉药o剧情向爬台存档",
-      "summary": "Length: 04:34 AuthorID: 626375647 Play: 193 Favorite: 8 Danmaku: 0 Comment: 17 孤独が心を引き裂きかけても 哪怕孤独就要撕裂心脏 その手を払って独りになっても 哪怕撒手独自忍受凄凉 期待が苦痛へと変わり果てても 哪怕期待化作痛苦模样 僕らは期待していられるかな 我们能否依旧怀抱希望 ------------------------------------- 振付本家：BV1zbYjzVEM3 音源本",
+      "summary": "Length: 04:34 AuthorID: 626375647 Play: 321 Favorite: 9 Danmaku: 0 Comment: 20 孤独が心を引き裂きかけても 哪怕孤独就要撕裂心脏 その手を払って独りになっても 哪怕撒手独自忍受凄凉 期待が苦痛へと変わり果てても 哪怕期待化作痛苦模样 僕らは期待していられるかな 我们能否依旧怀抱希望 ------------------------------------- 振付本家：BV1zbYjzVEM3 音源本",
       "author": "纸箱箱箱箱箱",
       "url": "https://www.bilibili.com/video/av117712370073863",
       "published_at": "2026-12-04",
@@ -60,7 +62,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉免费遛娃烧烤露营！能钓鱼玩水玩沙",
-      "summary": "Length: 01:29 AuthorID: 510621129 Play: 563 Favorite: 8 Danmaku: 1 Comment: 3 离武昌市区开车半个小时！有着超美的杉树林，在天然树荫下露营，开着卡丁车在树林间穿梭，在细腻的江边沙滩上钓鱼玩水玩沙，附免费沙滩详细路线！ Match By: title,tag",
+      "summary": "Length: 01:29 AuthorID: 510621129 Play: 585 Favorite: 8 Danmaku: 1 Comment: 3 离武昌市区开车半个小时！有着超美的杉树林，在天然树荫下露营，开着卡丁车在树林间穿梭，在细腻的江边沙滩上钓鱼玩水玩沙，附免费沙滩详细路线！ Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117717034074531",
       "published_at": "2026-12-02",
@@ -136,7 +138,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "圣诞礼盒，3D打印专属定制",
-      "summary": "Length: 00:40 AuthorID: 516403439 Play: 364 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
+      "summary": "Length: 00:40 AuthorID: 516403439 Play: 365 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117691482374453",
       "published_at": "2026-11-28",
@@ -148,7 +150,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉免费遛娃烧烤露营，能玩水玩沙公园",
-      "summary": "Length: 01:44 AuthorID: 510621129 Play: 2305 Favorite: 58 Danmaku: 0 Comment: 7 从武昌市区开车半个小时就能到！这里有着超美的杉树林，细腻的江边沙滩，在树荫下露营太舒服啦！附免费沙滩详细路线攻略和露营好物分享 Match By: title,tag",
+      "summary": "Length: 01:44 AuthorID: 510621129 Play: 2343 Favorite: 59 Danmaku: 0 Comment: 7 从武昌市区开车半个小时就能到！这里有着超美的杉树林，细腻的江边沙滩，在树荫下露营太舒服啦！附免费沙滩详细路线攻略和露营好物分享 Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117688781244122",
       "published_at": "2026-11-27",
@@ -212,7 +214,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "掌管耗材的“神”",
-      "summary": "Length: 00:19 AuthorID: 516403439 Play: 443 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
+      "summary": "Length: 00:19 AuthorID: 516403439 Play: 444 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117670125177303",
       "published_at": "2026-11-24",
@@ -256,7 +258,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉10个免费遛娃宝藏地！值得反复刷N次",
-      "summary": "Length: 02:57 AuthorID: 510621129 Play: 1160 Favorite: 88 Danmaku: 0 Comment: 1 记得点赞收藏，周末带娃直接冲。 Match By: title,description,tag",
+      "summary": "Length: 02:57 AuthorID: 510621129 Play: 1193 Favorite: 91 Danmaku: 0 Comment: 1 记得点赞收藏，周末带娃直接冲。 Match By: title,description,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117660377417891",
       "published_at": "2026-11-22",
@@ -280,7 +282,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "几好的太阳额！来东湖遛娃溜女朋友的～珍藏路线～#东湖游玩攻略 #武汉旅游攻略 #户外亲子徒步爬山 #中国地质大学 #珠宝首饰",
-      "summary": "Length: 03:11 AuthorID: 519738984 Play: 453 Favorite: 3 Danmaku: 0 Comment: 2 - Match By: title,tag",
+      "summary": "Length: 03:11 AuthorID: 519738984 Play: 456 Favorite: 3 Danmaku: 0 Comment: 2 - Match By: title,tag",
       "author": "魔滴刚",
       "url": "https://www.bilibili.com/video/av117641284948371",
       "published_at": "2026-11-19",
@@ -292,7 +294,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉麓客岛最新0元遛娃攻略免费天花板：开放时间有调整，水线公园也暂停开放了。",
-      "summary": "Length: 01:26 AuthorID: 510621129 Play: 793 Favorite: 19 Danmaku: 0 Comment: 4 - Match By: title",
+      "summary": "Length: 01:26 AuthorID: 510621129 Play: 805 Favorite: 19 Danmaku: 0 Comment: 4 - Match By: title",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117626336445675",
       "published_at": "2026-11-16",
@@ -352,7 +354,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "带老人娃逛武汉赏秋，最怕的就是台阶！",
-      "summary": "Length: 04:32 AuthorID: 19051389 Play: 719 Favorite: 21 Danmaku: 0 Comment: 2 谁懂啊！三代人一起在武汉赏秋，最折磨人的不是走路，是台阶！ 带爷爷奶奶 + 小朋友出门，爬山、爬台阶的景点直接 pass！ 这条路线，全程平路，一步台阶都不用爬 第一站：解放公园公孙坪银杏 上百棵银杏连成林子，11 月中旬金黄，落叶堆到脚踝。 奶奶安安静静看风景，小朋友在落叶里撒欢，画面太治愈。 第二站：沙湖公园 C 区",
+      "summary": "Length: 04:32 AuthorID: 19051389 Play: 731 Favorite: 21 Danmaku: 0 Comment: 2 谁懂啊！三代人一起在武汉赏秋，最折磨人的不是走路，是台阶！ 带爷爷奶奶 + 小朋友出门，爬山、爬台阶的景点直接 pass！ 这条路线，全程平路，一步台阶都不用爬 第一站：解放公园公孙坪银杏 上百棵银杏连成林子，11 月中旬金黄，落叶堆到脚踝。 奶奶安安静静看风景，小朋友在落叶里撒欢，画面太治愈。 第二站：沙湖公园 C 区",
       "author": "小橙的城市地图",
       "url": "https://www.bilibili.com/video/av117585886648391",
       "published_at": "2026-11-09",
@@ -400,7 +402,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉真正的亲子入门徒步路线-木兰古门小环线！",
-      "summary": "Length: 04:13 AuthorID: 13710009 Play: 369 Favorite: 5 Danmaku: 0 Comment: 5 可以说是武汉最有体验感的亲子入门徒步路线了，导航黄陂古门冲就能到达路线起点。两步路搜索木兰古门，里面4公里的那条就是这个路线了，全程4公里左右爬升大概两百多不到三百米。一路都是天然形成的怪石，这个季节还有各种红叶。全程大部分是石板台阶路，少量岩石和沙石路。不需要手脚并用攀岩什么的，不用带手套。带足饮食就行，山上没有补给。有登",
+      "summary": "Length: 04:13 AuthorID: 13710009 Play: 373 Favorite: 5 Danmaku: 0 Comment: 5 可以说是武汉最有体验感的亲子入门徒步路线了，导航黄陂古门冲就能到达路线起点。两步路搜索木兰古门，里面4公里的那条就是这个路线了，全程4公里左右爬升大概两百多不到三百米。一路都是天然形成的怪石，这个季节还有各种红叶。全程大部分是石板台阶路，少量岩石和沙石路。不需要手脚并用攀岩什么的，不用带手套。带足饮食就行，山上没有补给。有登",
       "author": "瞭望塔Vision",
       "url": "https://www.bilibili.com/video/av117564025931664",
       "published_at": "2026-11-05",
