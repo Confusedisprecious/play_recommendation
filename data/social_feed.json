@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-05T18:53:15+08:00",
+  "generated_at": "2026-12-06T04:40:27+08:00",
   "latest_published_at": "2026-12-01",
   "freshness": {
     "live_window_days": 7,
     "current_window_days": 30,
     "stale_after_days": 30,
     "retention_days": 30,
-    "oldest_kept_date": "2026-11-05",
-    "expired_items_removed": 0
+    "oldest_kept_date": "2026-11-06",
+    "expired_items_removed": 1
   },
   "source_health": {
-    "status": "degraded",
-    "last_discovery_at": "2026-12-05T18:53:12+08:00",
+    "status": "healthy",
+    "last_discovery_at": "2026-12-06T04:40:22+08:00",
     "automatic_sources": {
       "news_rss": {
-        "status": "error",
-        "last_attempt_at": "2026-12-05T18:53:12+08:00",
+        "status": "healthy",
+        "last_attempt_at": "2026-12-06T04:40:22+08:00",
         "item_count": 0,
-        "message": "not well-formed (invalid token): line 1, column 41"
+        "schedule": "every_2_hours"
       },
       "rsshub": {
         "status": "healthy",
-        "last_attempt_at": "2026-12-05T18:53:12+08:00",
-        "item_count": 25
+        "last_attempt_at": "2026-12-06T04:40:22+08:00",
+        "item_count": 26
       }
     },
     "connectors": {
@@ -35,10 +35,8 @@
         "credential_scope": "local_only"
       }
     },
-    "pending_review": 23,
-    "errors": [
-      "News RSS: not well-formed (invalid token): line 1, column 41"
-    ]
+    "pending_review": 24,
+    "errors": []
   },
   "policy": {
     "collection_mode": "trusted_public_feed_or_reviewed_authorized_export",
@@ -92,7 +90,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-05T18:53:15+08:00",
+      "collected_at": "2026-12-06T04:40:27+08:00",
       "discovery_query": "武汉 亲子 活动"
     },
     {
@@ -112,7 +110,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-05T18:53:15+08:00",
+      "collected_at": "2026-12-06T04:40:27+08:00",
       "discovery_query": "武汉 亲子 活动"
     },
     {
@@ -132,7 +130,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.i06xyzXVzwXVUFVcG3miqg&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-05T18:53:15+08:00",
+      "collected_at": "2026-12-06T04:40:27+08:00",
       "discovery_query": "武汉 菊展",
       "image_source": "rss_thumbnail"
     },
@@ -153,7 +151,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.kg1qaiVHvEwwhBiNz5OlZg&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-05T18:53:15+08:00",
+      "collected_at": "2026-12-06T04:40:27+08:00",
       "discovery_query": "武汉 菊展",
       "image_source": "rss_thumbnail"
     },
@@ -174,29 +172,9 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.tSHKO9qfRpgEIB__spOk_g&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-05T18:53:15+08:00",
+      "collected_at": "2026-12-06T04:40:27+08:00",
       "discovery_query": "武汉 亲子 活动",
       "image_source": "rss_thumbnail"
-    },
-    {
-      "id": "3d82552601350d89",
-      "platform": "local_news",
-      "source_type": "public_news_rss",
-      "title": "一图收藏全城秋色，武汉公园赏秋地图发布",
-      "summary": "武汉的秋天，是有层次的。先是栾树、无患子筛下碎金，再是红枫、鸡爪槭烧出连片的红；等到11月中旬，法桐、银杏集体转黄，之后水杉、池杉便全线“刷红”。 沙湖公园红枫树。 陶进 摄 日前，武汉市园林和林业局发布公园赏秋地图，将江城秋色点位梳理成 ...",
-      "author": "长江网",
-      "url": "https://news.cjn.cn/whpd/yw_19947/202611/t5356283.htm",
-      "published_at": "2026-11-05",
-      "place_name": "",
-      "district": "",
-      "tags": [
-        "实时资讯",
-        "武汉文旅"
-      ],
-      "image": "",
-      "review_status": "auto_trusted",
-      "collected_at": "2026-12-05T18:53:15+08:00",
-      "discovery_query": "武汉 公园 展览"
     }
   ]
 }
