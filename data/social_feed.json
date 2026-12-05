@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:06:37+08:00",
+  "generated_at": "2026-12-05T09:03:33+08:00",
   "latest_published_at": "2026-12-01",
   "freshness": {
     "live_window_days": 7,
@@ -10,19 +10,19 @@
     "expired_items_removed": 0
   },
   "source_health": {
-    "status": "degraded",
-    "last_discovery_at": "2026-12-05T01:06:33+08:00",
+    "status": "healthy",
+    "last_discovery_at": "2026-12-05T09:03:27+08:00",
     "automatic_sources": {
       "news_rss": {
-        "status": "error",
-        "last_attempt_at": "2026-12-05T01:06:33+08:00",
-        "item_count": 0,
-        "message": "not well-formed (invalid token): line 1, column 41"
+        "status": "healthy",
+        "last_attempt_at": "2026-12-05T09:03:27+08:00",
+        "item_count": 3,
+        "schedule": "every_2_hours"
       },
       "rsshub": {
         "status": "healthy",
-        "last_attempt_at": "2026-12-05T01:06:33+08:00",
-        "item_count": 27
+        "last_attempt_at": "2026-12-05T09:03:27+08:00",
+        "item_count": 25
       }
     },
     "connectors": {
@@ -35,10 +35,8 @@
         "credential_scope": "local_only"
       }
     },
-    "pending_review": 25,
-    "errors": [
-      "News RSS: not well-formed (invalid token): line 1, column 41"
-    ]
+    "pending_review": 23,
+    "errors": []
   },
   "policy": {
     "collection_mode": "trusted_public_feed_or_reviewed_authorized_export",
@@ -92,7 +90,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-05T01:06:37+08:00",
+      "collected_at": "2026-12-05T09:03:33+08:00",
       "discovery_query": "武汉 亲子 活动"
     },
     {
@@ -112,7 +110,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-05T01:06:37+08:00",
+      "collected_at": "2026-12-05T09:03:33+08:00",
       "discovery_query": "武汉 亲子 活动"
     },
     {
@@ -132,7 +130,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.i06xyzXVzwXVUFVcG3miqg&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-05T01:06:37+08:00",
+      "collected_at": "2026-12-05T09:03:33+08:00",
       "discovery_query": "武汉 菊展",
       "image_source": "rss_thumbnail"
     },
@@ -153,7 +151,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.kg1qaiVHvEwwhBiNz5OlZg&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-05T01:06:37+08:00",
+      "collected_at": "2026-12-05T09:03:33+08:00",
       "discovery_query": "武汉 菊展",
       "image_source": "rss_thumbnail"
     },
@@ -174,7 +172,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.tSHKO9qfRpgEIB__spOk_g&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-05T01:06:37+08:00",
+      "collected_at": "2026-12-05T09:03:33+08:00",
       "discovery_query": "武汉 亲子 活动",
       "image_source": "rss_thumbnail"
     },
@@ -195,7 +193,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-05T01:06:37+08:00",
+      "collected_at": "2026-12-05T09:03:33+08:00",
       "discovery_query": "武汉 公园 展览"
     }
   ]
