@@ -1,36 +1,36 @@
 {
   "city": "武汉",
   "source": "Open-Meteo",
-  "fetched_at": "2026-12-06 21:40",
+  "fetched_at": "2026-12-07 05:57",
   "current": {
-    "temperature": 11.9,
-    "code": 80,
-    "label": "阵雨"
+    "temperature": 8.2,
+    "code": 51,
+    "label": "毛毛雨"
   },
   "days": [
-    {
-      "date": "2026-12-06",
-      "code": 95,
-      "label": "雷阵雨",
-      "t_max": 17.4,
-      "t_min": 10.7,
-      "rain_prob": 100
-    },
     {
       "date": "2026-12-07",
       "code": 81,
       "label": "阵雨",
-      "t_max": 10.6,
+      "t_max": 10.1,
       "t_min": 4.7,
       "rain_prob": 100
     },
     {
       "date": "2026-12-08",
+      "code": 63,
+      "label": "中雨",
+      "t_max": 4.7,
+      "t_min": 2.4,
+      "rain_prob": 99
+    },
+    {
+      "date": "2026-12-09",
       "code": 61,
       "label": "小雨",
-      "t_max": 4.7,
-      "t_min": 2.6,
-      "rain_prob": 96
+      "t_max": 5.8,
+      "t_min": 2.4,
+      "rain_prob": 91
     }
   ],
   "advice": {
