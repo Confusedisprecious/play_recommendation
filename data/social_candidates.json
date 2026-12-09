@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:44:35+08:00",
+  "generated_at": "2026-12-09T12:51:43+08:00",
   "publish_requires_review": true,
   "configured": {
     "searxng": false,
@@ -9,13 +9,13 @@
   "source_status": {
     "news_rss": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-09T02:44:35+08:00",
+      "last_attempt_at": "2026-12-09T12:51:43+08:00",
       "item_count": 3,
       "schedule": "every_2_hours"
     },
     "rsshub": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-09T02:44:35+08:00",
+      "last_attempt_at": "2026-12-09T12:51:43+08:00",
       "item_count": 26
     }
   },
@@ -32,11 +32,23 @@
   "errors": [],
   "items": [
     {
+      "id": "f24653227c1d8deb",
+      "platform": "bilibili",
+      "source_type": "rsshub_feed",
+      "title": "5. 武汉看海计划达成！震撼鲸群漫游，灵动水母闪烁，沉浸式海洋体验太绝了#武汉旅行攻略 #海底氛围感 #遛娃好去处 #武汉拍照 #海洋奇遇",
+      "summary": "Length: 00:16 AuthorID: 3747575391849417 Play: 107 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title",
+      "author": "熊猫5303",
+      "url": "https://www.bilibili.com/video/av117748877298633",
+      "published_at": "2026-12-08",
+      "discovery_query": "B站视频搜索：武汉遛娃（最新发布）",
+      "review_status": "pending"
+    },
+    {
       "id": "ae2462e9104c75dd",
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "P3C从开箱到打印",
-      "summary": "Length: 00:33 AuthorID: 516403439 Play: 326 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
+      "summary": "Length: 00:33 AuthorID: 516403439 Play: 332 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117739616207808",
       "published_at": "2026-12-07",
@@ -60,7 +72,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "周末Vlog 武汉万象城牛屋遛娃",
-      "summary": "Length: 01:21 AuthorID: 243798433 Play: 132 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title,tag",
+      "summary": "Length: 01:21 AuthorID: 243798433 Play: 133 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title,tag",
       "author": "陈秋怪和小其狗",
       "url": "https://www.bilibili.com/video/av117733861624223",
       "published_at": "2026-12-05",
@@ -84,7 +96,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "【まほやく| 央亲子向】我这不能被称之为魔法的愿望...🌙武汉药o剧情向爬台存档",
-      "summary": "Length: 04:34 AuthorID: 626375647 Play: 514 Favorite: 18 Danmaku: 0 Comment: 20 孤独が心を引き裂きかけても 哪怕孤独就要撕裂心脏 その手を払って独りになっても 哪怕撒手独自忍受凄凉 期待が苦痛へと変わり果てても 哪怕期待化作痛苦模样 僕らは期待していられるかな 我们能否依旧怀抱希望 ------------------------------------- 振付本家：BV1zbYjzVEM3 音源",
+      "summary": "Length: 04:34 AuthorID: 626375647 Play: 520 Favorite: 18 Danmaku: 0 Comment: 20 孤独が心を引き裂きかけても 哪怕孤独就要撕裂心脏 その手を払って独りになっても 哪怕撒手独自忍受凄凉 期待が苦痛へと変わり果てても 哪怕期待化作痛苦模样 僕らは期待していられるかな 我们能否依旧怀抱希望 ------------------------------------- 振付本家：BV1zbYjzVEM3 音源",
       "author": "纸箱箱箱箱箱",
       "url": "https://www.bilibili.com/video/av117712370073863",
       "published_at": "2026-12-04",
@@ -96,7 +108,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉免费遛娃烧烤露营！能钓鱼玩水玩沙",
-      "summary": "Length: 01:29 AuthorID: 510621129 Play: 654 Favorite: 10 Danmaku: 1 Comment: 4 离武昌市区开车半个小时！有着超美的杉树林，在天然树荫下露营，开着卡丁车在树林间穿梭，在细腻的江边沙滩上钓鱼玩水玩沙，附免费沙滩详细路线！ Match By: title,tag",
+      "summary": "Length: 01:29 AuthorID: 510621129 Play: 657 Favorite: 10 Danmaku: 1 Comment: 4 离武昌市区开车半个小时！有着超美的杉树林，在天然树荫下露营，开着卡丁车在树林间穿梭，在细腻的江边沙滩上钓鱼玩水玩沙，附免费沙滩详细路线！ Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117717034074531",
       "published_at": "2026-12-02",
@@ -204,7 +216,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉免费遛娃烧烤露营，能玩水玩沙公园",
-      "summary": "Length: 01:44 AuthorID: 510621129 Play: 2536 Favorite: 66 Danmaku: 0 Comment: 7 从武昌市区开车半个小时就能到！这里有着超美的杉树林，细腻的江边沙滩，在树荫下露营太舒服啦！附免费沙滩详细路线攻略和露营好物分享 Match By: title,tag",
+      "summary": "Length: 01:44 AuthorID: 510621129 Play: 2541 Favorite: 66 Danmaku: 0 Comment: 7 从武昌市区开车半个小时就能到！这里有着超美的杉树林，细腻的江边沙滩，在树荫下露营太舒服啦！附免费沙滩详细路线攻略和露营好物分享 Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117688781244122",
       "published_at": "2026-11-27",
@@ -248,7 +260,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "掌管耗材的“神”",
-      "summary": "Length: 00:19 AuthorID: 516403439 Play: 451 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
+      "summary": "Length: 00:19 AuthorID: 516403439 Play: 454 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117670125177303",
       "published_at": "2026-11-24",
@@ -260,7 +272,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "这场亲子活动让爱被听见",
-      "summary": "Length: 01:05 AuthorID: 2141544330 Play: 34 Favorite: 0 Danmaku: 0 Comment: 0 心与心常相拥，爱与爱共生长——大方学校小学部“亲子润心”心理健康服务月精彩回顾 Match By: title,description,author,tag",
+      "summary": "Length: 01:05 AuthorID: 2141544330 Play: 35 Favorite: 0 Danmaku: 0 Comment: 0 心与心常相拥，爱与爱共生长——大方学校小学部“亲子润心”心理健康服务月精彩回顾 Match By: title,description,author,tag",
       "author": "武汉大方学校",
       "url": "https://www.bilibili.com/video/av117669302896192",
       "published_at": "2026-11-24",
@@ -292,7 +304,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉10个免费遛娃宝藏地！值得反复刷N次",
-      "summary": "Length: 02:57 AuthorID: 510621129 Play: 1398 Favorite: 114 Danmaku: 0 Comment: 1 记得点赞收藏，周末带娃直接冲。 Match By: title,description,tag",
+      "summary": "Length: 02:57 AuthorID: 510621129 Play: 1409 Favorite: 117 Danmaku: 0 Comment: 1 记得点赞收藏，周末带娃直接冲。 Match By: title,description,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117660377417891",
       "published_at": "2026-11-22",
@@ -340,7 +352,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉麓客岛最新0元遛娃攻略免费天花板：开放时间有调整，水线公园也暂停开放了。",
-      "summary": "Length: 01:26 AuthorID: 510621129 Play: 865 Favorite: 21 Danmaku: 0 Comment: 5 - Match By: title",
+      "summary": "Length: 01:26 AuthorID: 510621129 Play: 867 Favorite: 21 Danmaku: 0 Comment: 5 - Match By: title",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117626336445675",
       "published_at": "2026-11-16",
@@ -405,18 +417,6 @@
       "url": "https://www.bilibili.com/video/av117585886648391",
       "published_at": "2026-11-09",
       "discovery_query": "B站视频搜索：武汉亲子（最新发布）",
-      "review_status": "pending"
-    },
-    {
-      "id": "c4bee2326185877d",
-      "platform": "bilibili",
-      "source_type": "rsshub_feed",
-      "title": "从下载到创造，一台3D打印机能玩多久",
-      "summary": "Length: 00:20 AuthorID: 516403439 Play: 388 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
-      "author": "paulson沈",
-      "url": "https://www.bilibili.com/video/av117575702806619",
-      "published_at": "2026-11-08",
-      "discovery_query": "B站视频搜索：武汉遛娃（最新发布）",
       "review_status": "pending"
     }
   ]
