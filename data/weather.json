@@ -1,41 +1,41 @@
 {
   "city": "武汉",
   "source": "Open-Meteo",
-  "fetched_at": "2026-12-09 12:52",
+  "fetched_at": "2026-12-10 05:20",
   "current": {
-    "temperature": 4.2,
-    "code": 51,
-    "label": "毛毛雨"
+    "temperature": 1.7,
+    "code": 0,
+    "label": "晴"
   },
   "days": [
-    {
-      "date": "2026-12-09",
-      "code": 51,
-      "label": "毛毛雨",
-      "t_max": 5.9,
-      "t_min": 2.6,
-      "rain_prob": 92
-    },
     {
       "date": "2026-12-10",
       "code": 3,
       "label": "阴",
-      "t_max": 8.0,
-      "t_min": 1.7,
-      "rain_prob": 2
+      "t_max": 9.1,
+      "t_min": 1.0,
+      "rain_prob": 15
     },
     {
       "date": "2026-12-11",
-      "code": 51,
+      "code": 3,
+      "label": "阴",
+      "t_max": 10.1,
+      "t_min": 5.4,
+      "rain_prob": 37
+    },
+    {
+      "date": "2026-12-12",
+      "code": 55,
       "label": "毛毛雨",
-      "t_max": 8.4,
+      "t_max": 8.5,
       "t_min": 5.2,
-      "rain_prob": 24
+      "rain_prob": 88
     }
   ],
   "advice": {
     "scene": "indoor",
-    "headline": "今天降水概率 92%，优先室内场馆",
-    "detail": "雨具备好；若午后转晴，绿道散步也可以安排。"
+    "headline": "今天最低仅 1°C，注意保暖",
+    "detail": "户外活动选在午后最暖的时段，多带一件外套。"
   }
 }
