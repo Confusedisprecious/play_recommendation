@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-13T14:29:20+08:00",
-  "latest_published_at": "2026-12-11",
+  "generated_at": "2026-12-14T07:53:48+08:00",
+  "latest_published_at": "2026-12-12",
   "freshness": {
     "live_window_days": 7,
     "current_window_days": 30,
     "stale_after_days": 30,
     "retention_days": 30,
-    "oldest_kept_date": "2026-11-13",
+    "oldest_kept_date": "2026-11-14",
     "expired_items_removed": 0
   },
   "source_health": {
-    "status": "degraded",
-    "last_discovery_at": "2026-12-13T14:29:17+08:00",
+    "status": "healthy",
+    "last_discovery_at": "2026-12-14T07:53:43+08:00",
     "automatic_sources": {
       "news_rss": {
-        "status": "error",
-        "last_attempt_at": "2026-12-13T14:29:17+08:00",
-        "item_count": 0,
-        "message": "not well-formed (invalid token): line 1, column 41"
+        "status": "healthy",
+        "last_attempt_at": "2026-12-14T07:53:43+08:00",
+        "item_count": 2,
+        "schedule": "every_2_hours"
       },
       "rsshub": {
         "status": "healthy",
-        "last_attempt_at": "2026-12-13T14:29:17+08:00",
+        "last_attempt_at": "2026-12-14T07:53:43+08:00",
         "item_count": 28
       }
     },
@@ -36,9 +36,7 @@
       }
     },
     "pending_review": 25,
-    "errors": [
-      "News RSS: not well-formed (invalid token): line 1, column 41"
-    ]
+    "errors": []
   },
   "policy": {
     "collection_mode": "trusted_public_feed_or_reviewed_authorized_export",
@@ -83,7 +81,7 @@
       "summary": "12月12日，长江国家文化公园建设保护成果展在湖北黄冈开展，集中展示沿线13个省（区、市）的26个文化遗产保护案例。长江国家文化公园于2021年底启动建设，以文化遗产整体性、系统性保护为首要任务。此次展览是“沿着长江读懂中国”长江国家文化公园建设保护交流展示活动的一部分，将持续至年底。 走进东坡赤壁",
       "author": "长江网",
       "url": "https://news.cjn.cn/whpd/yw_19947/202612/t5368095.htm",
-      "published_at": "2026-12-11",
+      "published_at": "2026-12-12",
       "place_name": "",
       "district": "",
       "tags": [
@@ -92,7 +90,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-13T14:29:20+08:00",
+      "collected_at": "2026-12-14T07:53:48+08:00",
       "discovery_query": "武汉 公园 展览"
     },
     {
@@ -112,7 +110,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-13T14:29:20+08:00",
+      "collected_at": "2026-12-14T07:53:48+08:00",
       "discovery_query": "武汉 亲子 活动"
     },
     {
@@ -132,7 +130,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-13T14:29:20+08:00",
+      "collected_at": "2026-12-14T07:53:48+08:00",
       "discovery_query": "武汉 亲子 活动"
     },
     {
@@ -140,8 +138,8 @@
       "platform": "local_news",
       "source_type": "public_news_rss",
       "title": "“00后”养菊达人拥有个人主题展台 武汉金秋菊展越办越年轻",
-      "summary": "11月17日，沙湖公园的秋雨打在花瓣上，几朵白色丝菊被雨水压低了头。朱恒伸手轻轻抖落花心积存的雨水，花头又重新舒展开来。这是武汉金秋菊展的现场，也是他第一次以“民间养菊达人”的身份，在这里拥有一个属于自己的个人主题展台。 神似荷包蛋的“汴京初桂” 草编花盆高低错落，近百盆菊花多是其他展台上见不到的国",
-      "author": "荆楚网新闻频道",
+      "summary": "11月17日，沙湖公园的秋雨打在花瓣上，几朵白色丝菊被雨水压低了头。朱恒伸手轻轻抖落花心积存的雨水，花头又重新舒展开来。这是武汉金秋菊展的现场，也是他第一次以“民间养菊达人”的身份，在这里拥有一个属于自己的个人主题展台。 神似荷包蛋的 ...",
+      "author": "荆楚网",
       "url": "https://news.cnhubei.com/content/2026-11/28/content_20307636.html",
       "published_at": "2026-11-28",
       "place_name": "",
@@ -150,11 +148,10 @@
         "实时资讯",
         "武汉文旅"
       ],
-      "image": "https://www.bing.com/th?id=ONUT.qh8KucZtITNGQFOoD0OO2g&pid=News&w=960&h=540&c=7&rs=1",
+      "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-13T14:29:20+08:00",
-      "discovery_query": "武汉 公园 展览",
-      "image_source": "rss_thumbnail"
+      "collected_at": "2026-12-14T07:53:48+08:00",
+      "discovery_query": "武汉 菊展"
     },
     {
       "id": "dd2e2205760237d1",
@@ -173,7 +170,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.kg1qaiVHvEwwhBiNz5OlZg&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-13T14:29:20+08:00",
+      "collected_at": "2026-12-14T07:53:48+08:00",
       "discovery_query": "武汉 菊展",
       "image_source": "rss_thumbnail"
     },
@@ -194,7 +191,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.tSHKO9qfRpgEIB__spOk_g&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-13T14:29:20+08:00",
+      "collected_at": "2026-12-14T07:53:48+08:00",
       "discovery_query": "武汉 亲子 活动",
       "image_source": "rss_thumbnail"
     }
