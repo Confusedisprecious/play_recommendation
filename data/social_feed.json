@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-14T22:28:04+08:00",
-  "latest_published_at": "2026-12-12",
+  "generated_at": "2026-12-15T20:47:12+08:00",
+  "latest_published_at": "2026-12-14",
   "freshness": {
     "live_window_days": 7,
     "current_window_days": 30,
     "stale_after_days": 30,
     "retention_days": 30,
-    "oldest_kept_date": "2026-11-14",
+    "oldest_kept_date": "2026-11-15",
     "expired_items_removed": 0
   },
   "source_health": {
     "status": "healthy",
-    "last_discovery_at": "2026-12-14T22:27:58+08:00",
+    "last_discovery_at": "2026-12-15T20:47:07+08:00",
     "automatic_sources": {
       "news_rss": {
         "status": "healthy",
-        "last_attempt_at": "2026-12-14T22:27:58+08:00",
-        "item_count": 1,
+        "last_attempt_at": "2026-12-15T20:47:07+08:00",
+        "item_count": 2,
         "schedule": "every_2_hours"
       },
       "rsshub": {
         "status": "healthy",
-        "last_attempt_at": "2026-12-14T22:27:58+08:00",
-        "item_count": 29
+        "last_attempt_at": "2026-12-15T20:47:07+08:00",
+        "item_count": 28
       }
     },
     "connectors": {
@@ -35,7 +35,7 @@
         "credential_scope": "local_only"
       }
     },
-    "pending_review": 26,
+    "pending_review": 25,
     "errors": []
   },
   "policy": {
@@ -74,6 +74,26 @@
   ],
   "items": [
     {
+      "id": "55aef2c8f7b466aa",
+      "platform": "local_news",
+      "source_type": "public_news_rss",
+      "title": "东西湖一商场宣布开放夜间免费停车，四五百个车位对周边居民开放",
+      "summary": "长江日报大武汉客户端12月15日讯（记者尹勤兵 实习生王诗语）12月15日至12月19日期间，每日20:00至次日10:00，东西湖区海林广场地下停车场负一、负二层道闸系统将自动切换为“免费放行”模式。据悉，这是该商场继2024年2月冻雨天气后，第二次推出应急免费停车公益活动。 海林广场策划部经理包",
+      "author": "长江网",
+      "url": "https://news.cjn.cn/whpd/yw_19947/202612/t5369151.htm",
+      "published_at": "2026-12-14",
+      "place_name": "",
+      "district": "东西湖区",
+      "tags": [
+        "实时资讯",
+        "武汉文旅"
+      ],
+      "image": "",
+      "review_status": "auto_trusted",
+      "collected_at": "2026-12-15T20:47:12+08:00",
+      "discovery_query": "武汉 商场 亲子"
+    },
+    {
       "id": "f739ddbd9643aadf",
       "platform": "local_news",
       "source_type": "public_news_rss",
@@ -90,7 +110,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-14T22:28:04+08:00",
+      "collected_at": "2026-12-15T20:47:12+08:00",
       "discovery_query": "武汉 公园 展览"
     },
     {
@@ -110,7 +130,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-14T22:28:04+08:00",
+      "collected_at": "2026-12-15T20:47:12+08:00",
       "discovery_query": "武汉 亲子 活动"
     },
     {
@@ -130,7 +150,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-14T22:28:04+08:00",
+      "collected_at": "2026-12-15T20:47:12+08:00",
       "discovery_query": "武汉 亲子 活动"
     },
     {
@@ -150,7 +170,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-14T22:28:04+08:00",
+      "collected_at": "2026-12-15T20:47:12+08:00",
       "discovery_query": "武汉 菊展"
     },
     {
@@ -170,7 +190,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.kg1qaiVHvEwwhBiNz5OlZg&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-14T22:28:04+08:00",
+      "collected_at": "2026-12-15T20:47:12+08:00",
       "discovery_query": "武汉 菊展",
       "image_source": "rss_thumbnail"
     },
@@ -191,7 +211,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.tSHKO9qfRpgEIB__spOk_g&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-14T22:28:04+08:00",
+      "collected_at": "2026-12-15T20:47:12+08:00",
       "discovery_query": "武汉 亲子 活动",
       "image_source": "rss_thumbnail"
     }
