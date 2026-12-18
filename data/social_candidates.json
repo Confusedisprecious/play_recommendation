@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:14:42+08:00",
+  "generated_at": "2026-12-18T09:33:05+08:00",
   "publish_requires_review": true,
   "configured": {
     "searxng": false,
@@ -9,13 +9,13 @@
   "source_status": {
     "news_rss": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-18T06:14:42+08:00",
+      "last_attempt_at": "2026-12-18T09:33:05+08:00",
       "item_count": 0,
       "schedule": "every_2_hours"
     },
     "rsshub": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-18T06:14:42+08:00",
+      "last_attempt_at": "2026-12-18T09:33:05+08:00",
       "item_count": 28
     }
   },
@@ -36,7 +36,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "3D打印机选购，模型打印，孩子体验",
-      "summary": "Length: 01:06 AuthorID: 516403439 Play: 354 Favorite: 1 Danmaku: 0 Comment: 2 - Match By: tag",
+      "summary": "Length: 01:06 AuthorID: 516403439 Play: 356 Favorite: 1 Danmaku: 0 Comment: 2 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117794494481344",
       "published_at": "2026-12-16",
@@ -296,7 +296,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "【亲测对比】武汉三家医院六月龄儿保真实体验",
-      "summary": "Length: 04:06 AuthorID: 1454094708 Play: 226 Favorite: 3 Danmaku: 1 Comment: 1 本期分享武汉三家机构的 6 月龄儿保真实体验，涵盖社区免费儿保、武汉市儿童医院、同济医院。从检查项目、就诊体验、停车便利度到医生判断尺度、骨密度结果差异都一一说到，最后附上选院建议，给武汉的新手爸妈做个参考，少跑冤枉路。 # 六月龄宝宝 #武汉儿保 #新手爸妈 #育儿干货 #儿保对比 Match By: title,de",
+      "summary": "Length: 04:06 AuthorID: 1454094708 Play: 229 Favorite: 3 Danmaku: 1 Comment: 1 本期分享武汉三家机构的 6 月龄儿保真实体验，涵盖社区免费儿保、武汉市儿童医院、同济医院。从检查项目、就诊体验、停车便利度到医生判断尺度、骨密度结果差异都一一说到，最后附上选院建议，给武汉的新手爸妈做个参考，少跑冤枉路。 # 六月龄宝宝 #武汉儿保 #新手爸妈 #育儿干货 #儿保对比 Match By: title,de",
       "author": "苹苹果果成长日记",
       "url": "https://www.bilibili.com/video/av117709853428029",
       "published_at": "2026-12-01",
@@ -340,7 +340,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉免费遛娃烧烤露营，能玩水玩沙公园",
-      "summary": "Length: 01:44 AuthorID: 510621129 Play: 2836 Favorite: 78 Danmaku: 0 Comment: 8 从武昌市区开车半个小时就能到！这里有着超美的杉树林，细腻的江边沙滩，在树荫下露营太舒服啦！附免费沙滩详细路线攻略和露营好物分享 Match By: title,tag",
+      "summary": "Length: 01:44 AuthorID: 510621129 Play: 2837 Favorite: 78 Danmaku: 0 Comment: 8 从武昌市区开车半个小时就能到！这里有着超美的杉树林，细腻的江边沙滩，在树荫下露营太舒服啦！附免费沙滩详细路线攻略和露营好物分享 Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117688781244122",
       "published_at": "2026-11-27",
@@ -428,7 +428,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉10个免费遛娃宝藏地！值得反复刷N次",
-      "summary": "Length: 02:57 AuthorID: 510621129 Play: 1620 Favorite: 142 Danmaku: 0 Comment: 1 记得点赞收藏，周末带娃直接冲。 Match By: title,description,tag",
+      "summary": "Length: 02:57 AuthorID: 510621129 Play: 1622 Favorite: 143 Danmaku: 0 Comment: 1 记得点赞收藏，周末带娃直接冲。 Match By: title,description,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117660377417891",
       "published_at": "2026-11-22",
