@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:04:28+08:00",
+  "generated_at": "2026-12-19T22:18:48+08:00",
   "publish_requires_review": true,
   "configured": {
     "searxng": false,
@@ -8,15 +8,15 @@
   },
   "source_status": {
     "news_rss": {
-      "status": "error",
-      "last_attempt_at": "2026-12-19T16:04:28+08:00",
-      "item_count": 0,
-      "message": "not well-formed (invalid token): line 1, column 41"
+      "status": "healthy",
+      "last_attempt_at": "2026-12-19T22:18:48+08:00",
+      "item_count": 1,
+      "schedule": "every_2_hours"
     },
     "rsshub": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-19T16:04:28+08:00",
-      "item_count": 29
+      "last_attempt_at": "2026-12-19T22:18:48+08:00",
+      "item_count": 30
     }
   },
   "connectors": {
@@ -29,16 +29,14 @@
       "credential_scope": "local_only"
     }
   },
-  "errors": [
-    "News RSS: not well-formed (invalid token): line 1, column 41"
-  ],
+  "errors": [],
   "items": [
     {
       "id": "688e7647502f58d2",
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉出发带娃非常推荐的海上小岛~湄洲岛️！想带娃去海边！不一定非要去海南，这份性价比超高的湄洲岛遛娃攻略一定记得收藏！",
-      "summary": "Length: 01:42 AuthorID: 510621129 Play: 505 Favorite: 11 Danmaku: 0 Comment: 1 - Match By: title,tag",
+      "summary": "Length: 01:42 AuthorID: 510621129 Play: 842 Favorite: 12 Danmaku: 0 Comment: 1 - Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117807530378726",
       "published_at": "2026-12-18",
@@ -58,11 +56,23 @@
       "review_status": "pending"
     },
     {
+      "id": "7307133b15571076",
+      "platform": "bilibili",
+      "source_type": "rsshub_feed",
+      "title": "#武汉大雪 #亲子陪伴 春天到武汉看樱花，冬天到武汉看大雪。#下雪天的周末",
+      "summary": "Length: 05:04 AuthorID: 432578517 Play: 123 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title,tag",
+      "author": "仁者仁心2",
+      "url": "https://www.bilibili.com/video/av117807362607517",
+      "published_at": "2026-12-18",
+      "discovery_query": "B站视频搜索：武汉亲子（最新发布）",
+      "review_status": "pending"
+    },
+    {
       "id": "603209076144fc73",
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "3D打印机选购，模型打印，孩子体验",
-      "summary": "Length: 01:06 AuthorID: 516403439 Play: 364 Favorite: 1 Danmaku: 0 Comment: 2 - Match By: tag",
+      "summary": "Length: 01:06 AuthorID: 516403439 Play: 366 Favorite: 1 Danmaku: 0 Comment: 2 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117794494481344",
       "published_at": "2026-12-16",
@@ -111,6 +121,26 @@
       "image": "",
       "image_source": "",
       "discovery_query": "武汉 商场 亲子",
+      "review_status": "auto_trusted"
+    },
+    {
+      "id": "b4b7443ae2cb2749",
+      "platform": "local_news",
+      "source_type": "public_news_rss",
+      "title": "武汉多个景区发布临时闭园通知",
+      "summary": "受强冷空气影响，预计13日至16日上午我市低温雨雪冰冻过程持续。 13日我市有间断小雨，其中黄陂北部山区冻雨、冰粒转雨夹雪或小雪。 14日至16日上午我市将自西北向东南逐渐转雪，其中14日晚至15日为过程最强时段，全市大到暴雪、局地大暴雪，中南部伴有短时冰粒、冻雨，16日早晨最大积雪深度10～15厘米，局地可达20厘米以上。 此外，13日至16日白天有3到4级偏北风，阵风5到7级，江河湖库及山地周 ...",
+      "author": "长江网",
+      "url": "https://news.cjn.cn/whpd/yw_19947/202612/t5368254.htm",
+      "published_at": "2026-12-13",
+      "place_name": "",
+      "district": "",
+      "tags": [
+        "实时资讯",
+        "武汉文旅"
+      ],
+      "image": "",
+      "image_source": "",
+      "discovery_query": "武汉 景区 最新 开放",
       "review_status": "auto_trusted"
     },
     {
@@ -174,7 +204,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "5. 武汉看海计划达成！震撼鲸群漫游，灵动水母闪烁，沉浸式海洋体验太绝了#武汉旅行攻略 #海底氛围感 #遛娃好去处 #武汉拍照 #海洋奇遇",
-      "summary": "Length: 00:16 AuthorID: 3747575391849417 Play: 108 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title",
+      "summary": "Length: 00:16 AuthorID: 3747575391849417 Play: 109 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title",
       "author": "熊猫5303",
       "url": "https://www.bilibili.com/video/av117748877298633",
       "published_at": "2026-12-08",
@@ -210,7 +240,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "【武汉药o|央亲子】祈愿无情的月亮不要带走你",
-      "summary": "Length: 04:02 AuthorID: 84509186 Play: 143 Favorite: 11 Danmaku: 0 Comment: 2 oz@林霏开-Hypersonmia Match By: title",
+      "summary": "Length: 04:02 AuthorID: 84509186 Play: 145 Favorite: 12 Danmaku: 0 Comment: 2 oz@林霏开-Hypersonmia Match By: title",
       "author": "乐无忧uu",
       "url": "https://www.bilibili.com/video/av117729113677751",
       "published_at": "2026-12-06",
@@ -222,7 +252,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "周末Vlog 武汉万象城牛屋遛娃",
-      "summary": "Length: 01:21 AuthorID: 243798433 Play: 134 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title,tag",
+      "summary": "Length: 01:21 AuthorID: 243798433 Play: 135 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title,tag",
       "author": "团团是女王",
       "url": "https://www.bilibili.com/video/av117733861624223",
       "published_at": "2026-12-05",
@@ -246,7 +276,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "【まほやく| 央亲子向】我这不能被称之为魔法的愿望...🌙武汉药o剧情向爬台存档",
-      "summary": "Length: 04:34 AuthorID: 626375647 Play: 654 Favorite: 21 Danmaku: 0 Comment: 20 孤独が心を引き裂きかけても 哪怕孤独就要撕裂心脏 その手を払って独りになっても 哪怕撒手独自忍受凄凉 期待が苦痛へと変わり果てても 哪怕期待化作痛苦模样 僕らは期待していられるかな 我们能否依旧怀抱希望 ------------------------------------- 振付本家：BV1zbYjzVEM3 音源",
+      "summary": "Length: 04:34 AuthorID: 626375647 Play: 658 Favorite: 21 Danmaku: 0 Comment: 21 孤独が心を引き裂きかけても 哪怕孤独就要撕裂心脏 その手を払って独りになっても 哪怕撒手独自忍受凄凉 期待が苦痛へと変わり果てても 哪怕期待化作痛苦模样 僕らは期待していられるかな 我们能否依旧怀抱希望 ------------------------------------- 振付本家：BV1zbYjzVEM3 音源",
       "author": "纸箱箱箱箱箱",
       "url": "https://www.bilibili.com/video/av117712370073863",
       "published_at": "2026-12-04",
@@ -258,7 +288,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉免费遛娃烧烤露营！能钓鱼玩水玩沙",
-      "summary": "Length: 01:29 AuthorID: 510621129 Play: 772 Favorite: 13 Danmaku: 1 Comment: 4 离武昌市区开车半个小时！有着超美的杉树林，在天然树荫下露营，开着卡丁车在树林间穿梭，在细腻的江边沙滩上钓鱼玩水玩沙，附免费沙滩详细路线！ Match By: title,tag",
+      "summary": "Length: 01:29 AuthorID: 510621129 Play: 779 Favorite: 13 Danmaku: 1 Comment: 4 离武昌市区开车半个小时！有着超美的杉树林，在天然树荫下露营，开着卡丁车在树林间穿梭，在细腻的江边沙滩上钓鱼玩水玩沙，附免费沙滩详细路线！ Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117717034074531",
       "published_at": "2026-12-02",
@@ -270,7 +300,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "定制课表",
-      "summary": "Length: 00:28 AuthorID: 516403439 Play: 325 Favorite: 2 Danmaku: 0 Comment: 0 - Match By: tag",
+      "summary": "Length: 00:28 AuthorID: 516403439 Play: 327 Favorite: 2 Danmaku: 0 Comment: 0 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117711061387690",
       "published_at": "2026-12-02",
@@ -322,7 +352,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "【亲测对比】武汉三家医院六月龄儿保真实体验",
-      "summary": "Length: 04:06 AuthorID: 1454094708 Play: 251 Favorite: 3 Danmaku: 1 Comment: 1 本期分享武汉三家机构的 6 月龄儿保真实体验，涵盖社区免费儿保、武汉市儿童医院、同济医院。从检查项目、就诊体验、停车便利度到医生判断尺度、骨密度结果差异都一一说到，最后附上选院建议，给武汉的新手爸妈做个参考，少跑冤枉路。 # 六月龄宝宝 #武汉儿保 #新手爸妈 #育儿干货 #儿保对比 Match By: title,de",
+      "summary": "Length: 04:06 AuthorID: 1454094708 Play: 256 Favorite: 3 Danmaku: 1 Comment: 1 本期分享武汉三家机构的 6 月龄儿保真实体验，涵盖社区免费儿保、武汉市儿童医院、同济医院。从检查项目、就诊体验、停车便利度到医生判断尺度、骨密度结果差异都一一说到，最后附上选院建议，给武汉的新手爸妈做个参考，少跑冤枉路。 # 六月龄宝宝 #武汉儿保 #新手爸妈 #育儿干货 #儿保对比 Match By: title,de",
       "author": "苹苹果果成长日记",
       "url": "https://www.bilibili.com/video/av117709853428029",
       "published_at": "2026-12-01",
@@ -366,7 +396,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉免费遛娃烧烤露营，能玩水玩沙公园",
-      "summary": "Length: 01:44 AuthorID: 510621129 Play: 2861 Favorite: 79 Danmaku: 0 Comment: 8 从武昌市区开车半个小时就能到！这里有着超美的杉树林，细腻的江边沙滩，在树荫下露营太舒服啦！附免费沙滩详细路线攻略和露营好物分享 Match By: title,tag",
+      "summary": "Length: 01:44 AuthorID: 510621129 Play: 2870 Favorite: 80 Danmaku: 0 Comment: 8 从武昌市区开车半个小时就能到！这里有着超美的杉树林，细腻的江边沙滩，在树荫下露营太舒服啦！附免费沙滩详细路线攻略和露营好物分享 Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117688781244122",
       "published_at": "2026-11-27",
@@ -454,7 +484,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉10个免费遛娃宝藏地！值得反复刷N次",
-      "summary": "Length: 02:57 AuthorID: 510621129 Play: 1644 Favorite: 146 Danmaku: 0 Comment: 1 记得点赞收藏，周末带娃直接冲。 Match By: title,description,tag",
+      "summary": "Length: 02:57 AuthorID: 510621129 Play: 1652 Favorite: 147 Danmaku: 0 Comment: 1 记得点赞收藏，周末带娃直接冲。 Match By: title,description,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117660377417891",
       "published_at": "2026-11-22",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:04:32+08:00",
+  "generated_at": "2026-12-19T22:18:53+08:00",
   "latest_published_at": "2026-12-14",
   "freshness": {
     "live_window_days": 7,
@@ -10,19 +10,19 @@
     "expired_items_removed": 0
   },
   "source_health": {
-    "status": "degraded",
-    "last_discovery_at": "2026-12-19T16:04:28+08:00",
+    "status": "healthy",
+    "last_discovery_at": "2026-12-19T22:18:48+08:00",
     "automatic_sources": {
       "news_rss": {
-        "status": "error",
-        "last_attempt_at": "2026-12-19T16:04:28+08:00",
-        "item_count": 0,
-        "message": "not well-formed (invalid token): line 1, column 41"
+        "status": "healthy",
+        "last_attempt_at": "2026-12-19T22:18:48+08:00",
+        "item_count": 1,
+        "schedule": "every_2_hours"
       },
       "rsshub": {
         "status": "healthy",
-        "last_attempt_at": "2026-12-19T16:04:28+08:00",
-        "item_count": 29
+        "last_attempt_at": "2026-12-19T22:18:48+08:00",
+        "item_count": 30
       }
     },
     "connectors": {
@@ -35,10 +35,8 @@
         "credential_scope": "local_only"
       }
     },
-    "pending_review": 27,
-    "errors": [
-      "News RSS: not well-formed (invalid token): line 1, column 41"
-    ]
+    "pending_review": 28,
+    "errors": []
   },
   "policy": {
     "collection_mode": "trusted_public_feed_or_reviewed_authorized_export",
@@ -92,8 +90,28 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-19T16:04:32+08:00",
+      "collected_at": "2026-12-19T22:18:53+08:00",
       "discovery_query": "武汉 商场 亲子"
+    },
+    {
+      "id": "b4b7443ae2cb2749",
+      "platform": "local_news",
+      "source_type": "public_news_rss",
+      "title": "武汉多个景区发布临时闭园通知",
+      "summary": "受强冷空气影响，预计13日至16日上午我市低温雨雪冰冻过程持续。 13日我市有间断小雨，其中黄陂北部山区冻雨、冰粒转雨夹雪或小雪。 14日至16日上午我市将自西北向东南逐渐转雪，其中14日晚至15日为过程最强时段，全市大到暴雪、局地大暴雪，中南部伴有短时冰粒、冻雨，16日早晨最大积雪深度10～15厘",
+      "author": "长江网",
+      "url": "https://news.cjn.cn/whpd/yw_19947/202612/t5368254.htm",
+      "published_at": "2026-12-13",
+      "place_name": "",
+      "district": "",
+      "tags": [
+        "实时资讯",
+        "武汉文旅"
+      ],
+      "image": "",
+      "review_status": "auto_trusted",
+      "collected_at": "2026-12-19T22:18:53+08:00",
+      "discovery_query": "武汉 景区 最新 开放"
     },
     {
       "id": "f739ddbd9643aadf",
@@ -112,7 +130,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-19T16:04:32+08:00",
+      "collected_at": "2026-12-19T22:18:53+08:00",
       "discovery_query": "武汉 公园 展览"
     },
     {
@@ -132,7 +150,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-19T16:04:32+08:00",
+      "collected_at": "2026-12-19T22:18:53+08:00",
       "discovery_query": "武汉 亲子 活动"
     },
     {
@@ -152,7 +170,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-19T16:04:32+08:00",
+      "collected_at": "2026-12-19T22:18:53+08:00",
       "discovery_query": "武汉 亲子 活动"
     },
     {
@@ -172,7 +190,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-19T16:04:32+08:00",
+      "collected_at": "2026-12-19T22:18:53+08:00",
       "discovery_query": "武汉 菊展"
     },
     {
@@ -192,7 +210,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.kg1qaiVHvEwwhBiNz5OlZg&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-19T16:04:32+08:00",
+      "collected_at": "2026-12-19T22:18:53+08:00",
       "discovery_query": "武汉 菊展",
       "image_source": "rss_thumbnail"
     },
@@ -213,7 +231,7 @@
       ],
       "image": "https://www.bing.com/th?id=ONUT.tSHKO9qfRpgEIB__spOk_g&pid=News&w=960&h=540&c=7&rs=1",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-19T16:04:32+08:00",
+      "collected_at": "2026-12-19T22:18:53+08:00",
       "discovery_query": "武汉 亲子 活动",
       "image_source": "rss_thumbnail"
     }
