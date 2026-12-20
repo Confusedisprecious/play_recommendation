@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:35:35+08:00",
+  "generated_at": "2026-12-21T07:41:00+08:00",
   "publish_requires_review": true,
   "configured": {
     "searxng": false,
@@ -9,13 +9,13 @@
   "source_status": {
     "news_rss": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-21T02:35:35+08:00",
-      "item_count": 1,
+      "last_attempt_at": "2026-12-21T07:41:00+08:00",
+      "item_count": 0,
       "schedule": "every_2_hours"
     },
     "rsshub": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-21T02:35:35+08:00",
+      "last_attempt_at": "2026-12-21T07:41:00+08:00",
       "item_count": 30
     }
   },
@@ -36,7 +36,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "周末放电首选，沉浸式海洋画面加动感氛围，娃坐进去全程安静又投入 #赢刻 #武汉海底世界 #遛娃放电 #沉浸式体验 #海洋世界",
-      "summary": "Length: 00:27 AuthorID: 3747575391849417 Play: 102 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title",
+      "summary": "Length: 00:27 AuthorID: 3747575391849417 Play: 104 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title",
       "author": "熊猫5303",
       "url": "https://www.bilibili.com/video/av117816304862509",
       "published_at": "2026-12-20",
@@ -60,7 +60,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉出发带娃非常推荐的海上小岛~湄洲岛️！想带娃去海边！不一定非要去海南，这份性价比超高的湄洲岛遛娃攻略一定记得收藏！",
-      "summary": "Length: 01:42 AuthorID: 510621129 Play: 917 Favorite: 14 Danmaku: 0 Comment: 3 - Match By: title,tag",
+      "summary": "Length: 01:42 AuthorID: 510621129 Play: 921 Favorite: 15 Danmaku: 0 Comment: 3 - Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117807530378726",
       "published_at": "2026-12-18",
@@ -300,7 +300,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "【まほやく| 央亲子向】我这不能被称之为魔法的愿望...🌙武汉药o剧情向爬台存档",
-      "summary": "Length: 04:34 AuthorID: 626375647 Play: 670 Favorite: 21 Danmaku: 0 Comment: 22 孤独が心を引き裂きかけても 哪怕孤独就要撕裂心脏 その手を払って独りになっても 哪怕撒手独自忍受凄凉 期待が苦痛へと変わり果てても 哪怕期待化作痛苦模样 僕らは期待していられるかな 我们能否依旧怀抱希望 ------------------------------------- 振付本家：BV1zbYjzVEM3 音源",
+      "summary": "Length: 04:34 AuthorID: 626375647 Play: 671 Favorite: 21 Danmaku: 0 Comment: 22 孤独が心を引き裂きかけても 哪怕孤独就要撕裂心脏 その手を払って独りになっても 哪怕撒手独自忍受凄凉 期待が苦痛へと変わり果てても 哪怕期待化作痛苦模样 僕らは期待していられるかな 我们能否依旧怀抱希望 ------------------------------------- 振付本家：BV1zbYjzVEM3 音源",
       "author": "纸箱箱箱箱箱",
       "url": "https://www.bilibili.com/video/av117712370073863",
       "published_at": "2026-12-04",
