@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:32:52+08:00",
+  "generated_at": "2026-12-23T10:33:56+08:00",
   "publish_requires_review": true,
   "configured": {
     "searxng": false,
@@ -9,14 +9,14 @@
   "source_status": {
     "news_rss": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-23T05:32:52+08:00",
-      "item_count": 1,
+      "last_attempt_at": "2026-12-23T10:33:56+08:00",
+      "item_count": 0,
       "schedule": "every_2_hours"
     },
     "rsshub": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-23T05:32:52+08:00",
-      "item_count": 34
+      "last_attempt_at": "2026-12-23T10:33:56+08:00",
+      "item_count": 32
     }
   },
   "connectors": {
@@ -36,7 +36,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "不用长途奔波去海边，市区江汉路就能带娃潜入深海，看完回家还能接着聊海洋生物 #赢刻 #武汉海底世界 #亲子游玩 #武汉遛娃好去处 #室内遛娃",
-      "summary": "Length: 00:27 AuthorID: 3747575391849417 Play: 104 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title",
+      "summary": "Length: 00:27 AuthorID: 3747575391849417 Play: 112 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title",
       "author": "熊猫5303",
       "url": "https://www.bilibili.com/video/av117827663037903",
       "published_at": "2026-12-22",
@@ -108,7 +108,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉出发带娃非常推荐的海上小岛~湄洲岛️！想带娃去海边！不一定非要去海南，这份性价比超高的湄洲岛遛娃攻略一定记得收藏！",
-      "summary": "Length: 01:42 AuthorID: 510621129 Play: 965 Favorite: 17 Danmaku: 0 Comment: 3 - Match By: title,tag",
+      "summary": "Length: 01:42 AuthorID: 510621129 Play: 967 Favorite: 18 Danmaku: 0 Comment: 3 - Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117807530378726",
       "published_at": "2026-12-18",
@@ -348,7 +348,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "【まほやく| 央亲子向】我这不能被称之为魔法的愿望...🌙武汉药o剧情向爬台存档",
-      "summary": "Length: 04:34 AuthorID: 626375647 Play: 678 Favorite: 21 Danmaku: 0 Comment: 22 孤独が心を引き裂きかけても 哪怕孤独就要撕裂心脏 その手を払って独りになっても 哪怕撒手独自忍受凄凉 期待が苦痛へと変わり果てても 哪怕期待化作痛苦模样 僕らは期待していられるかな 我们能否依旧怀抱希望 ------------------------------------- 振付本家：BV1zbYjzVEM3 音源",
+      "summary": "Length: 04:34 AuthorID: 626375647 Play: 679 Favorite: 21 Danmaku: 0 Comment: 22 孤独が心を引き裂きかけても 哪怕孤独就要撕裂心脏 その手を払って独りになっても 哪怕撒手独自忍受凄凉 期待が苦痛へと変わり果てても 哪怕期待化作痛苦模样 僕らは期待していられるかな 我们能否依旧怀抱希望 ------------------------------------- 振付本家：BV1zbYjzVEM3 音源",
       "author": "纸箱箱箱箱箱",
       "url": "https://www.bilibili.com/video/av117712370073863",
       "published_at": "2026-12-04",
@@ -360,7 +360,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉免费遛娃烧烤露营！能钓鱼玩水玩沙",
-      "summary": "Length: 01:29 AuthorID: 510621129 Play: 801 Favorite: 13 Danmaku: 1 Comment: 4 离武昌市区开车半个小时！有着超美的杉树林，在天然树荫下露营，开着卡丁车在树林间穿梭，在细腻的江边沙滩上钓鱼玩水玩沙，附免费沙滩详细路线！ Match By: title,tag",
+      "summary": "Length: 01:29 AuthorID: 510621129 Play: 802 Favorite: 13 Danmaku: 1 Comment: 4 离武昌市区开车半个小时！有着超美的杉树林，在天然树荫下露营，开着卡丁车在树林间穿梭，在细腻的江边沙滩上钓鱼玩水玩沙，附免费沙滩详细路线！ Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117717034074531",
       "published_at": "2026-12-02",
@@ -424,7 +424,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "【亲测对比】武汉三家医院六月龄儿保真实体验",
-      "summary": "Length: 04:06 AuthorID: 1454094708 Play: 283 Favorite: 5 Danmaku: 1 Comment: 1 本期分享武汉三家机构的 6 月龄儿保真实体验，涵盖社区免费儿保、武汉市儿童医院、同济医院。从检查项目、就诊体验、停车便利度到医生判断尺度、骨密度结果差异都一一说到，最后附上选院建议，给武汉的新手爸妈做个参考，少跑冤枉路。 # 六月龄宝宝 #武汉儿保 #新手爸妈 #育儿干货 #儿保对比 Match By: title,de",
+      "summary": "Length: 04:06 AuthorID: 1454094708 Play: 284 Favorite: 5 Danmaku: 1 Comment: 1 本期分享武汉三家机构的 6 月龄儿保真实体验，涵盖社区免费儿保、武汉市儿童医院、同济医院。从检查项目、就诊体验、停车便利度到医生判断尺度、骨密度结果差异都一一说到，最后附上选院建议，给武汉的新手爸妈做个参考，少跑冤枉路。 # 六月龄宝宝 #武汉儿保 #新手爸妈 #育儿干货 #儿保对比 Match By: title,de",
       "author": "苹苹果果成长日记",
       "url": "https://www.bilibili.com/video/av117709853428029",
       "published_at": "2026-12-01",
@@ -528,50 +528,6 @@
       "author": "武汉大方学校",
       "url": "https://www.bilibili.com/video/av117669302896192",
       "published_at": "2026-11-24",
-      "discovery_query": "B站视频搜索：武汉亲子（最新发布）",
-      "review_status": "pending"
-    },
-    {
-      "id": "33018b618d624cda",
-      "platform": "local_news",
-      "source_type": "public_news_rss",
-      "title": "武汉亲子家庭天兴洲观鸟，石膏复刻鸟脚印",
-      "summary": "11月22日，武汉市观鸟协会组织15组亲子家庭登上天兴洲，开展观鸟活动。活动中，亲子家庭在导师带领下走进洲头滩地，观察灌草丛、沙滩、浅水和江面里的越冬水鸟，学习使用望远镜、辨认鸟类。随后，大家在沙滩上寻找水鸟足迹，由导师根据趾数、趾长和蹼痕讲解鸟类的类群与活动习性，并选取完整脚印浇筑石膏，制成“足迹化石”。 天兴洲洲头是黑鹳在武汉的主要越冬地，活动希望通过实地观察与动手体验，提升青少年对湿地鸟类及 ...",
-      "author": "长江网",
-      "url": "https://news.cjn.cn/whpd/yw_19947/202611/t5361501.htm",
-      "published_at": "2026-11-22",
-      "place_name": "",
-      "district": "",
-      "tags": [
-        "实时资讯",
-        "武汉文旅"
-      ],
-      "image": "https://www.bing.com/th?id=ONUT.tSHKO9qfRpgEIB__spOk_g&pid=News&w=960&h=540&c=7&rs=1",
-      "image_source": "rss_thumbnail",
-      "discovery_query": "武汉 亲子 活动",
-      "review_status": "auto_trusted"
-    },
-    {
-      "id": "670ad34cf24e75b5",
-      "platform": "bilibili",
-      "source_type": "rsshub_feed",
-      "title": "武汉10个免费遛娃宝藏地！值得反复刷N次",
-      "summary": "Length: 02:57 AuthorID: 510621129 Play: 1675 Favorite: 149 Danmaku: 0 Comment: 1 记得点赞收藏，周末带娃直接冲。 Match By: title,description,tag",
-      "author": "小艾阿姨要努力",
-      "url": "https://www.bilibili.com/video/av117660377417891",
-      "published_at": "2026-11-22",
-      "discovery_query": "B站视频搜索：武汉遛娃（最新发布）",
-      "review_status": "pending"
-    },
-    {
-      "id": "b00d0a8d34ee831d",
-      "platform": "bilibili",
-      "source_type": "rsshub_feed",
-      "title": "坠入深蓝秘境，开启惊险深海之旅，体验不一样的海底浪漫#武汉海底世界 #深海冒险 #亲子游玩 #武汉去哪玩",
-      "summary": "Length: 00:16 AuthorID: 3747575391848890 Play: 119 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title,author",
-      "author": "大黑武汉",
-      "url": "https://www.bilibili.com/video/av117658397711182",
-      "published_at": "2026-11-22",
       "discovery_query": "B站视频搜索：武汉亲子（最新发布）",
       "review_status": "pending"
     }
