@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:38:01+08:00",
+  "generated_at": "2026-12-24T03:07:25+08:00",
   "publish_requires_review": true,
   "configured": {
     "searxng": false,
@@ -9,13 +9,13 @@
   "source_status": {
     "news_rss": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-23T19:38:01+08:00",
-      "item_count": 1,
+      "last_attempt_at": "2026-12-24T03:07:25+08:00",
+      "item_count": 3,
       "schedule": "every_2_hours"
     },
     "rsshub": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-23T19:38:01+08:00",
+      "last_attempt_at": "2026-12-24T03:07:25+08:00",
       "item_count": 33
     }
   },
@@ -48,7 +48,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉NIO day公益市集乐道摊位Vlog",
-      "summary": "Length: 00:57 AuthorID: 243798433 Play: 106 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title,tag",
+      "summary": "Length: 00:57 AuthorID: 243798433 Play: 107 Favorite: 0 Danmaku: 0 Comment: 0 Match By: title,tag",
       "author": "团团是女王",
       "url": "https://www.bilibili.com/video/av117827998581223",
       "published_at": "2026-12-22",
@@ -56,11 +56,51 @@
       "review_status": "pending"
     },
     {
+      "id": "6d3091e20fca662d",
+      "platform": "local_news",
+      "source_type": "public_news_rss",
+      "title": "武汉跨年夜点亮全城！100多项文旅活动点亮元旦假期",
+      "summary": "观长江灯光秀跨年倒计时，登黄鹤楼“迎新辞旧”，去东湖追新年的第一缕阳光⋯⋯元旦假期，你准备如何迎接新的一年？ 2026年12月23日，武汉市人民政府新闻办公室召开2027“相约武汉迎新年”全市元旦假期文旅活动新闻发布会。武汉市文化和旅游局相关负责人介绍，全市文旅以“山海寻梦 江城追光 ——2027相约武汉迎新年”为主题，推出跨年迎新、欢乐游园、观演看剧、艺展荟萃、时尚潮玩五大系列，100多项活动， ...",
+      "author": "长江网",
+      "url": "https://news.cjn.cn/whpd/yw_19947/202612/t5371688.htm",
+      "published_at": "2026-12-22",
+      "place_name": "",
+      "district": "",
+      "tags": [
+        "实时资讯",
+        "武汉文旅"
+      ],
+      "image": "",
+      "image_source": "",
+      "discovery_query": "武汉 亲子 活动",
+      "review_status": "auto_trusted"
+    },
+    {
+      "id": "061d63e88d0f7f26",
+      "platform": "local_news",
+      "source_type": "public_news_rss",
+      "title": "科技体验、灯火市集、音乐演出⋯⋯武汉各区邀您乐享跨年时光",
+      "summary": "元旦假期临近，武汉各区精心准备丰富多元的文旅活动，非遗庙会、冰雪玩乐、滨江潮玩、商圈市集轮番登场。从百年老街到近郊山水，从热闹商圈到城市公园，市民游客在家门口就能解锁仪式感满满的新年体验，全城都有好去处，随时随地开启跨年之旅。",
+      "author": "长江网",
+      "url": "https://news.cjn.cn/whpd/yw_19947/202612/t5371691.htm",
+      "published_at": "2026-12-22",
+      "place_name": "",
+      "district": "",
+      "tags": [
+        "实时资讯",
+        "武汉文旅"
+      ],
+      "image": "",
+      "image_source": "",
+      "discovery_query": "武汉 亲子 活动",
+      "review_status": "auto_trusted"
+    },
+    {
       "id": "b9dc3344f6744390",
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "异业圣诞主题活动",
-      "summary": "Length: 00:35 AuthorID: 516403439 Play: 340 Favorite: 0 Danmaku: 0 Comment: 2 - Match By: tag",
+      "summary": "Length: 00:35 AuthorID: 516403439 Play: 341 Favorite: 0 Danmaku: 0 Comment: 2 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117823451956122",
       "published_at": "2026-12-21",
@@ -72,7 +112,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "6#小宝宝第一次雪中玩耍，难得见到武汉大暴雪",
-      "summary": "Length: 16:07 AuthorID: 1435768789 Play: 107 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title,tag",
+      "summary": "Length: 16:07 AuthorID: 1435768789 Play: 109 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title,tag",
       "author": "无为觉知",
       "url": "https://www.bilibili.com/video/av117824190157233",
       "published_at": "2026-12-21",
@@ -120,7 +160,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉出发带娃非常推荐的海上小岛~湄洲岛️！想带娃去海边！不一定非要去海南，这份性价比超高的湄洲岛遛娃攻略一定记得收藏！",
-      "summary": "Length: 01:42 AuthorID: 510621129 Play: 976 Favorite: 18 Danmaku: 0 Comment: 3 - Match By: title,tag",
+      "summary": "Length: 01:42 AuthorID: 510621129 Play: 987 Favorite: 19 Danmaku: 0 Comment: 3 - Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117807530378726",
       "published_at": "2026-12-18",
@@ -252,7 +292,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "店铺展示",
-      "summary": "Length: 00:23 AuthorID: 516403439 Play: 396 Favorite: 1 Danmaku: 0 Comment: 2 - Match By: tag",
+      "summary": "Length: 00:23 AuthorID: 516403439 Play: 397 Favorite: 1 Danmaku: 0 Comment: 3 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117766744966501",
       "published_at": "2026-12-11",
@@ -324,7 +364,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "【武汉药o|央亲子】祈愿无情的月亮不要带走你",
-      "summary": "Length: 04:02 AuthorID: 84509186 Play: 152 Favorite: 12 Danmaku: 0 Comment: 2 oz@林霏开-Hypersonmia Match By: title",
+      "summary": "Length: 04:02 AuthorID: 84509186 Play: 153 Favorite: 12 Danmaku: 0 Comment: 2 oz@林霏开-Hypersonmia Match By: title",
       "author": "乐无忧uu",
       "url": "https://www.bilibili.com/video/av117729113677751",
       "published_at": "2026-12-06",
@@ -436,7 +476,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "【亲测对比】武汉三家医院六月龄儿保真实体验",
-      "summary": "Length: 04:06 AuthorID: 1454094708 Play: 285 Favorite: 5 Danmaku: 1 Comment: 1 本期分享武汉三家机构的 6 月龄儿保真实体验，涵盖社区免费儿保、武汉市儿童医院、同济医院。从检查项目、就诊体验、停车便利度到医生判断尺度、骨密度结果差异都一一说到，最后附上选院建议，给武汉的新手爸妈做个参考，少跑冤枉路。 # 六月龄宝宝 #武汉儿保 #新手爸妈 #育儿干货 #儿保对比 Match By: title,de",
+      "summary": "Length: 04:06 AuthorID: 1454094708 Play: 289 Favorite: 5 Danmaku: 1 Comment: 1 本期分享武汉三家机构的 6 月龄儿保真实体验，涵盖社区免费儿保、武汉市儿童医院、同济医院。从检查项目、就诊体验、停车便利度到医生判断尺度、骨密度结果差异都一一说到，最后附上选院建议，给武汉的新手爸妈做个参考，少跑冤枉路。 # 六月龄宝宝 #武汉儿保 #新手爸妈 #育儿干货 #儿保对比 Match By: title,de",
       "author": "苹苹果果成长日记",
       "url": "https://www.bilibili.com/video/av117709853428029",
       "published_at": "2026-12-01",
