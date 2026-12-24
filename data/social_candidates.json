@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:20:12+08:00",
+  "generated_at": "2026-12-25T07:04:13+08:00",
   "publish_requires_review": true,
   "configured": {
     "searxng": false,
@@ -9,13 +9,13 @@
   "source_status": {
     "news_rss": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-25T01:20:12+08:00",
+      "last_attempt_at": "2026-12-25T07:04:13+08:00",
       "item_count": 1,
       "schedule": "every_2_hours"
     },
     "rsshub": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-25T01:20:12+08:00",
+      "last_attempt_at": "2026-12-25T07:04:13+08:00",
       "item_count": 35
     }
   },
@@ -36,7 +36,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "冲冲冲",
-      "summary": "Length: 00:19 AuthorID: 516403439 Play: 326 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
+      "summary": "Length: 00:19 AuthorID: 516403439 Play: 335 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117841521150371",
       "published_at": "2026-12-24",
@@ -48,7 +48,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉动物园两只熊也是出息了，不知道什么时候学的人打架？从外面打进了小黑屋！",
-      "summary": "Length: 04:32 AuthorID: 3546725943871643 Play: 10 Favorite: 2 Danmaku: 0 Comment: 0 - Match By: title,tag",
+      "summary": "Length: 04:32 AuthorID: 3546725943871643 Play: 15 Favorite: 2 Danmaku: 0 Comment: 0 - Match By: title,tag",
       "author": "远嫁湖北的小湘姐",
       "url": "https://www.bilibili.com/video/av117841353312622",
       "published_at": "2026-12-24",
@@ -184,7 +184,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉出发带娃非常推荐的海上小岛~湄洲岛️！想带娃去海边！不一定非要去海南，这份性价比超高的湄洲岛遛娃攻略一定记得收藏！",
-      "summary": "Length: 01:42 AuthorID: 510621129 Play: 1003 Favorite: 21 Danmaku: 0 Comment: 3 - Match By: title,tag",
+      "summary": "Length: 01:42 AuthorID: 510621129 Play: 1004 Favorite: 21 Danmaku: 0 Comment: 3 - Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117807530378726",
       "published_at": "2026-12-18",
@@ -196,7 +196,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉玩雪神器",
-      "summary": "Length: 00:13 AuthorID: 516403439 Play: 353 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title,tag",
+      "summary": "Length: 00:13 AuthorID: 516403439 Play: 354 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title,tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117806439860650",
       "published_at": "2026-12-18",
@@ -436,7 +436,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉免费遛娃烧烤露营！能钓鱼玩水玩沙",
-      "summary": "Length: 01:29 AuthorID: 510621129 Play: 807 Favorite: 13 Danmaku: 1 Comment: 4 离武昌市区开车半个小时！有着超美的杉树林，在天然树荫下露营，开着卡丁车在树林间穿梭，在细腻的江边沙滩上钓鱼玩水玩沙，附免费沙滩详细路线！ Match By: title,tag",
+      "summary": "Length: 01:29 AuthorID: 510621129 Play: 808 Favorite: 13 Danmaku: 1 Comment: 4 离武昌市区开车半个小时！有着超美的杉树林，在天然树荫下露营，开着卡丁车在树林间穿梭，在细腻的江边沙滩上钓鱼玩水玩沙，附免费沙滩详细路线！ Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117717034074531",
       "published_at": "2026-12-02",
@@ -500,7 +500,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "【亲测对比】武汉三家医院六月龄儿保真实体验",
-      "summary": "Length: 04:06 AuthorID: 1454094708 Play: 301 Favorite: 5 Danmaku: 1 Comment: 1 本期分享武汉三家机构的 6 月龄儿保真实体验，涵盖社区免费儿保、武汉市儿童医院、同济医院。从检查项目、就诊体验、停车便利度到医生判断尺度、骨密度结果差异都一一说到，最后附上选院建议，给武汉的新手爸妈做个参考，少跑冤枉路。 # 六月龄宝宝 #武汉儿保 #新手爸妈 #育儿干货 #儿保对比 Match By: title,de",
+      "summary": "Length: 04:06 AuthorID: 1454094708 Play: 302 Favorite: 5 Danmaku: 1 Comment: 1 本期分享武汉三家机构的 6 月龄儿保真实体验，涵盖社区免费儿保、武汉市儿童医院、同济医院。从检查项目、就诊体验、停车便利度到医生判断尺度、骨密度结果差异都一一说到，最后附上选院建议，给武汉的新手爸妈做个参考，少跑冤枉路。 # 六月龄宝宝 #武汉儿保 #新手爸妈 #育儿干货 #儿保对比 Match By: title,de",
       "author": "苹苹果果成长日记",
       "url": "https://www.bilibili.com/video/av117709853428029",
       "published_at": "2026-12-01",
