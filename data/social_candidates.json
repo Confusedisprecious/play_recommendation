@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:48:52+08:00",
+  "generated_at": "2026-12-26T05:21:56+08:00",
   "publish_requires_review": true,
   "configured": {
     "searxng": false,
@@ -9,14 +9,14 @@
   "source_status": {
     "news_rss": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-25T23:48:52+08:00",
+      "last_attempt_at": "2026-12-26T05:21:56+08:00",
       "item_count": 2,
       "schedule": "every_2_hours"
     },
     "rsshub": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-25T23:48:52+08:00",
-      "item_count": 35
+      "last_attempt_at": "2026-12-26T05:21:56+08:00",
+      "item_count": 36
     }
   },
   "connectors": {
@@ -36,34 +36,10 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "心之初特教携手武汉理工大学未来医学科学与技术学院开展中药科普手工陪伴活动",
-      "summary": "Length: 01:58 AuthorID: 1302577994 Play: 16 Favorite: 0 Danmaku: 0 Comment: 0 心之初特教携手武汉理工大学未来医学科学与技术学院联合开展“纸箱循新生，药香伴星孩”中药科普手工活动，我校班级小朋友在志愿者陪伴下识中药、绘书签、做香囊，在药香与手作中感受传统中药文化的温度。活动旨在激发小朋友对植物的兴趣与爱护意识，帮助小朋友了解中药名称与特点，培养细致观察力和积极动手的态度，锻炼动手实践能力#特殊儿童康复",
+      "summary": "Length: 01:58 AuthorID: 1302577994 Play: 18 Favorite: 0 Danmaku: 0 Comment: 0 心之初特教携手武汉理工大学未来医学科学与技术学院联合开展“纸箱循新生，药香伴星孩”中药科普手工活动，我校班级小朋友在志愿者陪伴下识中药、绘书签、做香囊，在药香与手作中感受传统中药文化的温度。活动旨在激发小朋友对植物的兴趣与爱护意识，帮助小朋友了解中药名称与特点，培养细致观察力和积极动手的态度，锻炼动手实践能力#特殊儿童康复",
       "author": "心之初特殊教育学校",
       "url": "https://www.bilibili.com/video/av117845916653224",
       "published_at": "2026-12-25",
-      "discovery_query": "B站视频搜索：武汉亲子（最新发布）",
-      "review_status": "pending"
-    },
-    {
-      "id": "87b9a4ccb13d0c38",
-      "platform": "bilibili",
-      "source_type": "rsshub_feed",
-      "title": "冲冲冲",
-      "summary": "Length: 00:19 AuthorID: 516403439 Play: 352 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
-      "author": "paulson沈",
-      "url": "https://www.bilibili.com/video/av117841521150371",
-      "published_at": "2026-12-24",
-      "discovery_query": "B站视频搜索：武汉遛娃（最新发布）",
-      "review_status": "pending"
-    },
-    {
-      "id": "5b85fc919fe1a0fd",
-      "platform": "bilibili",
-      "source_type": "rsshub_feed",
-      "title": "武汉动物园两只熊也是出息了，不知道什么时候学的人打架？从外面打进了小黑屋！",
-      "summary": "Length: 04:32 AuthorID: 3546725943871643 Play: 174 Favorite: 2 Danmaku: 0 Comment: 5 - Match By: title,tag",
-      "author": "远嫁湖北的小湘姐",
-      "url": "https://www.bilibili.com/video/av117841353312622",
-      "published_at": "2026-12-24",
       "discovery_query": "B站视频搜索：武汉亲子（最新发布）",
       "review_status": "pending"
     },
@@ -75,7 +51,7 @@
       "summary": "12月25日，湖北省人民政府新闻办公室举行新闻发布会，介绍2027年全省文体旅商融合发展重点工作安排。明年，湖北将重点打造七大特色品牌活动，推出五大精品旅游线路。元旦、春节期间，全省将举办千余场跨年迎新活动，武汉将组织重点商圈、商业街区和商业综合体开展百余场促消费活动。 “知音湖北”七大特色品牌活动贯穿全年，分别为“欢乐过大年”“相约春天赏樱花”“悦动楚天”“文润荆楚”“长江有约”“长江文化艺术季 ...",
       "author": "长江网",
       "url": "https://news.cjn.cn/whpd/yw_19947/202612/t5372417.htm",
-      "published_at": "2026-12-24",
+      "published_at": "2026-12-25",
       "place_name": "",
       "district": "",
       "tags": [
@@ -86,6 +62,42 @@
       "image_source": "",
       "discovery_query": "武汉 亲子 活动",
       "review_status": "auto_trusted"
+    },
+    {
+      "id": "cc77e7940f05b5b5",
+      "platform": "bilibili",
+      "source_type": "rsshub_feed",
+      "title": "周末带娃不知道去哪？武汉江汉路这家海底世界，边玩边认识海洋生物，科普遛娃一次搞定 #赢刻 #武汉海底世界 #武汉遛娃好去处 #亲子游玩好去处 #适合孩子玩的地方",
+      "summary": "Length: 00:27 AuthorID: 3747575391849417 Play: 100 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title,tag",
+      "author": "熊猫5303",
+      "url": "https://www.bilibili.com/video/av117844624804202",
+      "published_at": "2026-12-25",
+      "discovery_query": "B站视频搜索：武汉亲子（最新发布）",
+      "review_status": "pending"
+    },
+    {
+      "id": "87b9a4ccb13d0c38",
+      "platform": "bilibili",
+      "source_type": "rsshub_feed",
+      "title": "冲冲冲",
+      "summary": "Length: 00:19 AuthorID: 516403439 Play: 353 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
+      "author": "paulson沈",
+      "url": "https://www.bilibili.com/video/av117841521150371",
+      "published_at": "2026-12-24",
+      "discovery_query": "B站视频搜索：武汉遛娃（最新发布）",
+      "review_status": "pending"
+    },
+    {
+      "id": "5b85fc919fe1a0fd",
+      "platform": "bilibili",
+      "source_type": "rsshub_feed",
+      "title": "武汉动物园两只熊也是出息了，不知道什么时候学的人打架？从外面打进了小黑屋！",
+      "summary": "Length: 04:32 AuthorID: 3546725943871643 Play: 176 Favorite: 2 Danmaku: 0 Comment: 5 - Match By: title,tag",
+      "author": "远嫁湖北的小湘姐",
+      "url": "https://www.bilibili.com/video/av117841353312622",
+      "published_at": "2026-12-24",
+      "discovery_query": "B站视频搜索：武汉亲子（最新发布）",
+      "review_status": "pending"
     },
     {
       "id": "6d3091e20fca662d",
@@ -132,7 +144,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "不用长途奔波去海边，市区江汉路就能带娃潜入深海，看完回家还能接着聊海洋生物 #赢刻 #武汉海底世界 #亲子游玩 #武汉遛娃好去处 #室内遛娃",
-      "summary": "Length: 00:27 AuthorID: 3747575391849417 Play: 112 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title",
+      "summary": "Length: 00:27 AuthorID: 3747575391849417 Play: 113 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title",
       "author": "熊猫5303",
       "url": "https://www.bilibili.com/video/av117827663037903",
       "published_at": "2026-12-22",
@@ -216,7 +228,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉出发带娃非常推荐的海上小岛~湄洲岛️！想带娃去海边！不一定非要去海南，这份性价比超高的湄洲岛遛娃攻略一定记得收藏！",
-      "summary": "Length: 01:42 AuthorID: 510621129 Play: 1017 Favorite: 21 Danmaku: 0 Comment: 3 - Match By: title,tag",
+      "summary": "Length: 01:42 AuthorID: 510621129 Play: 1022 Favorite: 21 Danmaku: 0 Comment: 3 - Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117807530378726",
       "published_at": "2026-12-18",
@@ -252,7 +264,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "3D打印机选购，模型打印，孩子体验",
-      "summary": "Length: 01:06 AuthorID: 516403439 Play: 374 Favorite: 2 Danmaku: 0 Comment: 2 - Match By: tag",
+      "summary": "Length: 01:06 AuthorID: 516403439 Play: 375 Favorite: 2 Danmaku: 0 Comment: 2 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117794494481344",
       "published_at": "2026-12-16",
@@ -264,7 +276,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉江汉路M+购物中心二楼，藏着一片蓝色深海✨超长海底隧道震撼鲸群拍照巨出片，还有特惠票超划算约会遛娃都合适#武汉海底世界 #江汉路好去处 #武汉周末去哪玩",
-      "summary": "Length: 00:27 AuthorID: 3747575391849417 Play: 140 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title,tag",
+      "summary": "Length: 00:27 AuthorID: 3747575391849417 Play: 141 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title,tag",
       "author": "熊猫5303",
       "url": "https://www.bilibili.com/video/av117794863581063",
       "published_at": "2026-12-16",
@@ -348,7 +360,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "店铺展示",
-      "summary": "Length: 00:23 AuthorID: 516403439 Play: 412 Favorite: 1 Danmaku: 0 Comment: 8 - Match By: tag",
+      "summary": "Length: 00:23 AuthorID: 516403439 Play: 413 Favorite: 1 Danmaku: 0 Comment: 8 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117766744966501",
       "published_at": "2026-12-11",
@@ -360,7 +372,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "不知不觉从筹备到开始已经快一年了，正式运营也有5个多月了，一路走来，感谢支持的朋友们，互联网真是个好东西，能碰到很多有趣的人",
-      "summary": "Length: 00:31 AuthorID: 516403439 Play: 336 Favorite: 2 Danmaku: 0 Comment: 0 - Match By: tag",
+      "summary": "Length: 00:31 AuthorID: 516403439 Play: 337 Favorite: 2 Danmaku: 0 Comment: 0 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117754531285424",
       "published_at": "2026-12-09",
@@ -456,7 +468,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "【まほやく| 央亲子向】我这不能被称之为魔法的愿望...🌙武汉药o剧情向爬台存档",
-      "summary": "Length: 04:34 AuthorID: 626375647 Play: 694 Favorite: 21 Danmaku: 0 Comment: 22 孤独が心を引き裂きかけても 哪怕孤独就要撕裂心脏 その手を払って独りになっても 哪怕撒手独自忍受凄凉 期待が苦痛へと変わり果てても 哪怕期待化作痛苦模样 僕らは期待していられるかな 我们能否依旧怀抱希望 ------------------------------------- 振付本家：BV1zbYjzVEM3 音源",
+      "summary": "Length: 04:34 AuthorID: 626375647 Play: 696 Favorite: 21 Danmaku: 0 Comment: 22 孤独が心を引き裂きかけても 哪怕孤独就要撕裂心脏 その手を払って独りになっても 哪怕撒手独自忍受凄凉 期待が苦痛へと変わり果てても 哪怕期待化作痛苦模样 僕らは期待していられるかな 我们能否依旧怀抱希望 ------------------------------------- 振付本家：BV1zbYjzVEM3 音源",
       "author": "纸箱箱箱箱箱",
       "url": "https://www.bilibili.com/video/av117712370073863",
       "published_at": "2026-12-04",
@@ -468,7 +480,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉免费遛娃烧烤露营！能钓鱼玩水玩沙",
-      "summary": "Length: 01:29 AuthorID: 510621129 Play: 813 Favorite: 13 Danmaku: 1 Comment: 4 离武昌市区开车半个小时！有着超美的杉树林，在天然树荫下露营，开着卡丁车在树林间穿梭，在细腻的江边沙滩上钓鱼玩水玩沙，附免费沙滩详细路线！ Match By: title,tag",
+      "summary": "Length: 01:29 AuthorID: 510621129 Play: 815 Favorite: 13 Danmaku: 1 Comment: 4 离武昌市区开车半个小时！有着超美的杉树林，在天然树荫下露营，开着卡丁车在树林间穿梭，在细腻的江边沙滩上钓鱼玩水玩沙，附免费沙滩详细路线！ Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117717034074531",
       "published_at": "2026-12-02",
