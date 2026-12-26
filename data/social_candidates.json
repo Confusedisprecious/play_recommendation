@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:21:56+08:00",
+  "generated_at": "2026-12-26T10:24:55+08:00",
   "publish_requires_review": true,
   "configured": {
     "searxng": false,
@@ -9,14 +9,14 @@
   "source_status": {
     "news_rss": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-26T05:21:56+08:00",
+      "last_attempt_at": "2026-12-26T10:24:55+08:00",
       "item_count": 2,
       "schedule": "every_2_hours"
     },
     "rsshub": {
       "status": "healthy",
-      "last_attempt_at": "2026-12-26T05:21:56+08:00",
-      "item_count": 36
+      "last_attempt_at": "2026-12-26T10:24:55+08:00",
+      "item_count": 34
     }
   },
   "connectors": {
@@ -36,7 +36,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "心之初特教携手武汉理工大学未来医学科学与技术学院开展中药科普手工陪伴活动",
-      "summary": "Length: 01:58 AuthorID: 1302577994 Play: 18 Favorite: 0 Danmaku: 0 Comment: 0 心之初特教携手武汉理工大学未来医学科学与技术学院联合开展“纸箱循新生，药香伴星孩”中药科普手工活动，我校班级小朋友在志愿者陪伴下识中药、绘书签、做香囊，在药香与手作中感受传统中药文化的温度。活动旨在激发小朋友对植物的兴趣与爱护意识，帮助小朋友了解中药名称与特点，培养细致观察力和积极动手的态度，锻炼动手实践能力#特殊儿童康复",
+      "summary": "Length: 01:58 AuthorID: 1302577994 Play: 23 Favorite: 0 Danmaku: 0 Comment: 0 心之初特教携手武汉理工大学未来医学科学与技术学院联合开展“纸箱循新生，药香伴星孩”中药科普手工活动，我校班级小朋友在志愿者陪伴下识中药、绘书签、做香囊，在药香与手作中感受传统中药文化的温度。活动旨在激发小朋友对植物的兴趣与爱护意识，帮助小朋友了解中药名称与特点，培养细致观察力和积极动手的态度，锻炼动手实践能力#特殊儿童康复",
       "author": "心之初特殊教育学校",
       "url": "https://www.bilibili.com/video/av117845916653224",
       "published_at": "2026-12-25",
@@ -76,11 +76,23 @@
       "review_status": "pending"
     },
     {
+      "id": "b0584b96c254c0e7",
+      "platform": "bilibili",
+      "source_type": "rsshub_feed",
+      "title": "带娃钻进海底隧道，鲸豚从身边游过，小朋友又怕又爱看，亲子照拍得超有爱 #赢刻 #武汉海底世界 #亲子打卡 #海洋世界 #遛娃日常",
+      "summary": "Length: 00:24 AuthorID: 3747575389753155 Play: 113 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: title,tag",
+      "author": "黑6874",
+      "url": "https://www.bilibili.com/video/av117844624809836",
+      "published_at": "2026-12-25",
+      "discovery_query": "B站视频搜索：武汉亲子（最新发布）",
+      "review_status": "pending"
+    },
+    {
       "id": "87b9a4ccb13d0c38",
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "冲冲冲",
-      "summary": "Length: 00:19 AuthorID: 516403439 Play: 353 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
+      "summary": "Length: 00:19 AuthorID: 516403439 Play: 354 Favorite: 0 Danmaku: 0 Comment: 0 - Match By: tag",
       "author": "paulson沈",
       "url": "https://www.bilibili.com/video/av117841521150371",
       "published_at": "2026-12-24",
@@ -92,7 +104,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉动物园两只熊也是出息了，不知道什么时候学的人打架？从外面打进了小黑屋！",
-      "summary": "Length: 04:32 AuthorID: 3546725943871643 Play: 176 Favorite: 2 Danmaku: 0 Comment: 5 - Match By: title,tag",
+      "summary": "Length: 04:32 AuthorID: 3546725943871643 Play: 177 Favorite: 2 Danmaku: 0 Comment: 5 - Match By: title,tag",
       "author": "远嫁湖北的小湘姐",
       "url": "https://www.bilibili.com/video/av117841353312622",
       "published_at": "2026-12-24",
@@ -228,7 +240,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉出发带娃非常推荐的海上小岛~湄洲岛️！想带娃去海边！不一定非要去海南，这份性价比超高的湄洲岛遛娃攻略一定记得收藏！",
-      "summary": "Length: 01:42 AuthorID: 510621129 Play: 1022 Favorite: 21 Danmaku: 0 Comment: 3 - Match By: title,tag",
+      "summary": "Length: 01:42 AuthorID: 510621129 Play: 1024 Favorite: 21 Danmaku: 0 Comment: 3 - Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117807530378726",
       "published_at": "2026-12-18",
@@ -468,7 +480,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "【まほやく| 央亲子向】我这不能被称之为魔法的愿望...🌙武汉药o剧情向爬台存档",
-      "summary": "Length: 04:34 AuthorID: 626375647 Play: 696 Favorite: 21 Danmaku: 0 Comment: 22 孤独が心を引き裂きかけても 哪怕孤独就要撕裂心脏 その手を払って独りになっても 哪怕撒手独自忍受凄凉 期待が苦痛へと変わり果てても 哪怕期待化作痛苦模样 僕らは期待していられるかな 我们能否依旧怀抱希望 ------------------------------------- 振付本家：BV1zbYjzVEM3 音源",
+      "summary": "Length: 04:34 AuthorID: 626375647 Play: 697 Favorite: 21 Danmaku: 0 Comment: 22 孤独が心を引き裂きかけても 哪怕孤独就要撕裂心脏 その手を払って独りになっても 哪怕撒手独自忍受凄凉 期待が苦痛へと変わり果てても 哪怕期待化作痛苦模样 僕らは期待していられるかな 我们能否依旧怀抱希望 ------------------------------------- 振付本家：BV1zbYjzVEM3 音源",
       "author": "纸箱箱箱箱箱",
       "url": "https://www.bilibili.com/video/av117712370073863",
       "published_at": "2026-12-04",
@@ -480,7 +492,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉免费遛娃烧烤露营！能钓鱼玩水玩沙",
-      "summary": "Length: 01:29 AuthorID: 510621129 Play: 815 Favorite: 13 Danmaku: 1 Comment: 4 离武昌市区开车半个小时！有着超美的杉树林，在天然树荫下露营，开着卡丁车在树林间穿梭，在细腻的江边沙滩上钓鱼玩水玩沙，附免费沙滩详细路线！ Match By: title,tag",
+      "summary": "Length: 01:29 AuthorID: 510621129 Play: 818 Favorite: 13 Danmaku: 1 Comment: 4 离武昌市区开车半个小时！有着超美的杉树林，在天然树荫下露营，开着卡丁车在树林间穿梭，在细腻的江边沙滩上钓鱼玩水玩沙，附免费沙滩详细路线！ Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117717034074531",
       "published_at": "2026-12-02",
@@ -588,7 +600,7 @@
       "platform": "bilibili",
       "source_type": "rsshub_feed",
       "title": "武汉免费遛娃烧烤露营，能玩水玩沙公园",
-      "summary": "Length: 01:44 AuthorID: 510621129 Play: 2901 Favorite: 82 Danmaku: 0 Comment: 8 从武昌市区开车半个小时就能到！这里有着超美的杉树林，细腻的江边沙滩，在树荫下露营太舒服啦！附免费沙滩详细路线攻略和露营好物分享 Match By: title,tag",
+      "summary": "Length: 01:44 AuthorID: 510621129 Play: 2938 Favorite: 83 Danmaku: 0 Comment: 8 从武昌市区开车半个小时就能到！这里有着超美的杉树林，细腻的江边沙滩，在树荫下露营太舒服啦！附免费沙滩详细路线攻略和露营好物分享 Match By: title,tag",
       "author": "小艾阿姨要努力",
       "url": "https://www.bilibili.com/video/av117688781244122",
       "published_at": "2026-11-27",
@@ -606,26 +618,6 @@
       "published_at": "2026-11-26",
       "discovery_query": "B站视频搜索：武汉遛娃（最新发布）",
       "review_status": "pending"
-    },
-    {
-      "id": "dd2e2205760237d1",
-      "platform": "local_news",
-      "source_type": "public_news_rss",
-      "title": "菊花不是一朵花而是一“束”花，这些菊花奥秘你知道吗？",
-      "summary": "武汉人秋日的仪式感，是到公园看菊展。双休假日，解放公园里市民围看武汉本土培育的“盘龙”系列菊花，打卡拍照，连声赞叹“太美了”。 解放公园绿色驿站布置的菊花景点。 近日，桂建芳院士自然科普工作室开展“湿地花城秋日的主角·菊” 自然科普活动，解放公园园林工程师姜曼带领湿地小卫士们从多个维度读懂菊花，在花香之中完成一场有趣的自然科普。 解锁花序，读懂生长密码 “我们眼前看到的这一大朵菊花，并不是一‘朵’ ...",
-      "author": "长江网",
-      "url": "https://news.cjn.cn/whpd/yw_19947/202611/t5362569.htm",
-      "published_at": "2026-11-25",
-      "place_name": "",
-      "district": "",
-      "tags": [
-        "实时资讯",
-        "武汉文旅"
-      ],
-      "image": "https://www.bing.com/th?id=ONUT.kg1qaiVHvEwwhBiNz5OlZg&pid=News&w=960&h=540&c=7&rs=1",
-      "image_source": "rss_thumbnail",
-      "discovery_query": "武汉 菊展",
-      "review_status": "auto_trusted"
     }
   ]
 }
