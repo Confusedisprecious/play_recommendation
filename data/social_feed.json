@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:25:00+08:00",
+  "generated_at": "2026-12-26T19:04:54+08:00",
   "latest_published_at": "2026-12-25",
   "freshness": {
     "live_window_days": 7,
@@ -11,18 +11,18 @@
   },
   "source_health": {
     "status": "healthy",
-    "last_discovery_at": "2026-12-26T10:24:55+08:00",
+    "last_discovery_at": "2026-12-26T19:04:49+08:00",
     "automatic_sources": {
       "news_rss": {
         "status": "healthy",
-        "last_attempt_at": "2026-12-26T10:24:55+08:00",
-        "item_count": 2,
+        "last_attempt_at": "2026-12-26T19:04:49+08:00",
+        "item_count": 1,
         "schedule": "every_2_hours"
       },
       "rsshub": {
         "status": "healthy",
-        "last_attempt_at": "2026-12-26T10:24:55+08:00",
-        "item_count": 34
+        "last_attempt_at": "2026-12-26T19:04:49+08:00",
+        "item_count": 16
       }
     },
     "connectors": {
@@ -35,7 +35,7 @@
         "credential_scope": "local_only"
       }
     },
-    "pending_review": 34,
+    "pending_review": 36,
     "errors": []
   },
   "policy": {
@@ -90,7 +90,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-26T10:25:00+08:00",
+      "collected_at": "2026-12-26T19:04:54+08:00",
       "discovery_query": "武汉 亲子 活动"
     },
     {
@@ -110,7 +110,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-26T10:25:00+08:00",
+      "collected_at": "2026-12-26T19:04:54+08:00",
       "discovery_query": "武汉 亲子 活动"
     },
     {
@@ -130,7 +130,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-26T10:25:00+08:00",
+      "collected_at": "2026-12-26T19:04:54+08:00",
       "discovery_query": "武汉 亲子 活动"
     },
     {
@@ -150,7 +150,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-26T10:25:00+08:00",
+      "collected_at": "2026-12-26T19:04:54+08:00",
       "discovery_query": "武汉 商场 亲子"
     },
     {
@@ -170,7 +170,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-26T10:25:00+08:00",
+      "collected_at": "2026-12-26T19:04:54+08:00",
       "discovery_query": "武汉 景区 最新 开放"
     },
     {
@@ -190,7 +190,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-26T10:25:00+08:00",
+      "collected_at": "2026-12-26T19:04:54+08:00",
       "discovery_query": "武汉 公园 展览"
     },
     {
@@ -210,7 +210,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-26T10:25:00+08:00",
+      "collected_at": "2026-12-26T19:04:54+08:00",
       "discovery_query": "武汉 亲子 活动"
     },
     {
@@ -230,7 +230,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-26T10:25:00+08:00",
+      "collected_at": "2026-12-26T19:04:54+08:00",
       "discovery_query": "武汉 亲子 活动"
     },
     {
@@ -250,7 +250,7 @@
       ],
       "image": "",
       "review_status": "auto_trusted",
-      "collected_at": "2026-12-26T10:25:00+08:00",
+      "collected_at": "2026-12-26T19:04:54+08:00",
       "discovery_query": "武汉 菊展"
     }
   ]
